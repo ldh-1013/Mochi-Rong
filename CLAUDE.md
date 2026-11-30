@@ -1,0 +1,83 @@
+# 모찌롱 (Mochi Rong) — Claude Code Game Studios
+
+Claude Code 서브에이전트 49개로 운영하는 인디 게임 개발 프레임워크를 Unity 모바일 게임 「모찌롱」에 적용한 구성이다.
+각 에이전트는 자기 영역만 맡아 책임을 분리하고 품질을 지킨다.
+
+## 프로젝트 정보
+
+- **게임**: 모찌롱 (Mochi Rong)
+- **장르/형태**: 모바일 2D 픽셀 아트 게임, 솔로 개발
+- **기준 문서**: `docs/MOCHIRONG_GDD_v1.0.md` (아직 없음. 사용자가 나중에 넣을 예정. 파일이 없으면 사용자에게 알리고 임의로 만들지 않는다)
+- **저장소**: https://github.com/ldh-1013/Mochi-Rong.git (브랜치 `main`)
+
+## 기술 스택
+
+- **엔진**: Unity (URP 2D), 버전은 Unity 프로젝트를 만든 뒤 `/setup-engine unity`로 확정
+- **언어**: C#
+- **대상 플랫폼**: 모바일 (Android/iOS)
+- **버전 관리**: Git, 트렁크 기반 개발. Unity 에셋은 Git LFS 사용
+- **LFS 대상**: `*.png *.psd *.wav *.mp3 *.ogg *.ttf *.otf`
+- **코드 루트**: `Assets/` (Unity는 `Assets/`와 `Packages/`만 컴파일한다. 규칙은 `Assets/CLAUDE.md` 참고)
+- **테스트 루트**: `Assets/Tests/EditMode/`, `Assets/Tests/PlayMode/`
+
+> **엔진 제한**: 이 프로젝트는 Unity만 사용한다. `godot-*`, `ue-*`, `unreal-specialist` 에이전트와 `docs/engine-reference/godot`·`unreal`은 사용하지 않는다. (템플릿 업그레이드 때 병합이 쉽도록 파일은 지우지 않고 그대로 둔다.)
+
+## 작업 규칙 (항상 지킬 것)
+
+1. **대화는 항상 한국어로 한다.**
+2. **예시 코드에는 동작 설명 주석을 충분히 넣는다.** 주석도 한국어로 쓴다.
+3. **Git**
+   - 커밋과 push는 **올릴 내용(변경 파일 목록)을 먼저 보여주고 사용자 확인을 받은 뒤에** 실행한다.
+   - **force push는 금지**한다. `reset --hard`, 원격 브랜치 삭제처럼 되돌릴 수 없는 명령도 쓰지 않는다.
+4. **이미지는 직접 그리거나 생성하지 않는다.** 웹에서 찾은 실제 자료를 쓰고 출처와 라이선스를 기록한다. 픽셀 스프라이트는 사용자가 별도로 지시할 때만 예외다.
+
+## 프로젝트 구조
+
+@.claude/docs/directory-structure.md
+
+## 엔진 버전 참고
+
+<!-- ENGINE-REFERENCE-IMPORT: 아래 줄은 엔진별 항목이다. 엔진이 정해지기 전에는 비어 있다.
+     /setup-engine, 기록 단계, /project-settings(engine.name)가
+     @docs/engine-reference/<engine>/VERSION.md 를 여기에 쓴다. -->
+
+
+## 기술 설정
+
+`project.yaml`(저장소 루트)이 설정의 기본 저장소다. 엔진, 전문가, 명명 규칙, 플랫폼, 성능, 모드를 담는다.
+스킬은 `resolve_config`로 읽는다(`.claude/docs/config-resolution.md` 참고).
+
+`.claude/docs/technical-preferences.md`는 **예전 방식의 대체 설정**이다. `project.yaml`에 키가 없을 때만 필요할 때 읽는다.
+
+## 협업 규칙
+
+@.claude/docs/coordination-rules.md
+
+## 협업 프로토콜
+
+**자율 실행이 아니라 사용자 주도 협업이다.**
+모든 작업은 `질문 -> 선택지 -> 결정 -> 초안 -> 승인` 순서로 진행한다.
+
+- Write/Edit를 쓰기 전에 항상 "[파일 경로]에 써도 될까요?"라고 묻는다.
+  (예외: `active.md` 추가, 에이전트 메모리, 오케스트레이션 스킬이 지정한 경로의 서브에이전트 새 파일. `.claude/rules/agent-memory.md` 참고)
+- 승인을 요청하기 전에 초안이나 요약을 보여준다.
+- 여러 파일을 바꾸는 작업은 전체 변경 목록에 대해 명시적 승인을 받는다.
+- 사용자 지시 없이 커밋하지 않는다.
+- 질문을 건너뛰거나 닫은 것은 답이 아니다. 아무것도 실행하지 말고 다시 물어보고 기다린다.
+- 이 파일이 있는 폴더(프로젝트 루트)가 아닌 곳에서 시작했다면 먼저 경고한다. 훅과 deny 규칙은 여기서 시작할 때만 적용된다.
+
+자세한 내용은 `docs/COLLABORATIVE-DESIGN-PRINCIPLE.md`를 본다.
+
+> **첫 세션이라면** `/start`로 안내형 온보딩을 시작한다.
+> 단, `/setup-engine unity`는 Unity 프로젝트를 만들고 버전을 정한 뒤에 실행한다.
+
+## 코딩 기준
+
+@.claude/docs/coding-standards.md
+
+## 컨텍스트 관리
+
+`.claude/docs/context-management.md`는 필요할 때만 읽는 참고 문서다. 아래 두 규칙은 다른 곳에서 이름으로 인용하므로 여기에 다시 적는다.
+
+- **`production/session-state/active.md`가 세션 체크포인트다.** 파일이 기억이고 대화는 아니다. 압축, 중단, `/clear` 뒤에는 이 파일을 가장 먼저 읽는다.
+- **`.claude/scripts/`의 도우미는 관찰만 내놓고 판정하지 않는다.** 점수를 매기거나 판단하는 스크립트는 결국 모드나 재정의와 어긋난다.
