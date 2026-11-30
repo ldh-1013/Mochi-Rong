@@ -29,7 +29,7 @@
 
 ## 🎮 핵심 게임 플레이
 
-모찌롱의 핵심은 하나의 모찌를 완성하기까지 이어지는 다섯 가지 조리 단계입니다.
+모찌롱의 핵심은 하나의 모찌를 완성하기까지 이어지는 여섯 단계(재료 선택 → 치대기 → 속 넣기 → 감싸기 → 자르기 → 서빙)입니다.
 
 | 단계 | 시스템 | 플레이 방식 |
 |---|---|---|
@@ -80,7 +80,7 @@
 | Stage 2 | 골목 모찌 가게 | MVP |
 | Stage 3 | 핫플 모찌 가게 | 1.0 |
 | Stage 4 | 백화점 입점 | 1.1 |
-| Stage 5 | 모찌롱 본점 | 1.1 |
+| Stage 5 | 모찌롱 본점 | 1.2 |
 
 성장 요소:
 - 레벨 및 경험치 시스템
@@ -112,7 +112,8 @@
 - 기준 가상 해상도: 270 × 480
 - Pixel Perfect 기반 픽셀 렌더링
 - 기준 PPU: 32
-- Point Filtering 및 무압축 텍스처
+- Point Filtering, 무압축 텍스처, Mip Maps OFF
+- 픽셀 아트는 Claude가 생성 스크립트(`tools/art/`)로 만들고 사람이 검수합니다 (GDD 2.9)
 - 진한 갈색 외곽선과 3단계 명암
 - 순흑색을 지양하고 부드러운 파스텔 팔레트 사용
 - 모든 캐릭터와 오브젝트의 픽셀 스타일 통일
@@ -128,7 +129,7 @@
 
 | 구분 | 기술 |
 |---|---|
-| Game Engine | Unity 6 LTS 또는 Unity 2022.3 LTS |
+| Game Engine | Unity 6000.3.29f1 (Unity 6.3 LTS) |
 | Language | C# |
 | Render Pipeline | Universal Render Pipeline (2D Renderer) |
 | Graphics | 2D Pixel Art / Pixel Perfect Camera |
@@ -136,13 +137,13 @@
 | Animation | Unity Animation / Spring Physics |
 | Data | ScriptableObject / JSON |
 | Localization | Unity Localization |
-| Save System | JSON 기반 로컬 저장 |
+| Save System | JSON 기반 로컬 저장 + 클라우드 저장 [1.0] (Play 게임즈 Saved Games, 안 되면 UGS Cloud Save) |
 | Analytics | Firebase Analytics |
 | Crash Reporting | Firebase Crashlytics |
-| Advertising | LevelPlay 또는 AdMob |
+| Advertising | AdMob (미디에이션은 출시 후 검토) |
 | In-App Purchase | Unity IAP |
 
-※ Unity 엔진 버전 및 일부 외부 패키지는 프로젝트 초기 설정 단계에서 확정합니다.
+※ 엔진 버전은 6000.3.29f1로 정했고, 일부 외부 패키지(광고·결제·클라우드 저장 등)는 해당 기능을 만들 때 확정합니다.
 
 ## 📁 프로젝트 구조
 
@@ -220,7 +221,7 @@ Assets/
 | 항목 | 목표 |
 |---|---|
 | Android | API 26 이상 |
-| iOS | 14 이상 (1.2 예정) |
+| iOS | 14 이상 (1.3 예정) |
 | 화면 비율 | 9:16 ~ 9:21 |
 | 목표 프레임 | 60 FPS |
 | 절전 모드 | 30 FPS |
@@ -243,10 +244,13 @@ Assets/
 
 ### 버전별 개발 범위
 
-- **MVP:** Stage 1~2, 핵심 조리 시스템, 기본 성장 및 UI, 사건 6개
-- **1.0:** Stage 3, 조수, 도감, 일일 콘텐츠, 광고 및 인앱 결제
-- **1.1:** Stage 4~5, 시즌 이벤트 및 추가 콘텐츠
-- **1.2:** 시즌 패스, 영어 지원, iOS 출시
+- **MVP (클로즈드 테스트 빌드):** Stage 1~2(Lv1~19), 핵심 조리 시스템, 기본 성장 및 UI, 도감, 일일 퀘스트·출석, 사건 6개, 단골 6명. 광고·인앱 결제·클라우드 저장 없음
+- **1.0 (정식 출시):** Stage 3(Lv20~34), 조수·진열대, 꾸미기·의상, 단골 스토리(6명×3챕터), 단면 공유, 광고·인앱 결제, 클라우드 저장
+- **1.1:** Stage 4, 멤버십 (1.0 출시 후 약 4주 목표)
+- **1.2:** Stage 5, 단골 챕터 4~5, 시즌 이벤트
+- **1.3:** 영어판, 시즌 패스, iOS 출시 (확정 전)
+
+단계별 상세 범위는 GDD 0.1의 "단계별 포함 기능" 표를 따릅니다.
 
 ## 🎯 개발 핵심 원칙
 
@@ -263,16 +267,17 @@ Assets/
 | 문서 | 설명 |
 |---|---|
 | `README.md` | 프로젝트 소개 및 개발 정보 |
-| `docs/MOCHIRONG_GDD_v1.1.md` | 모찌롱 상세 게임 기획서 |
-| `docs/MOCHIRONG_Monetization_v0.2.md` | 수익화 전략 기획서 |
+| `docs/MOCHIRONG_GDD_v1.2.md` | 모찌롱 상세 게임 기획서 |
+| `docs/MOCHIRONG_Monetization_v0.3.md` | 수익화 전략 기획서 |
 | `docs/asset_license_log.csv` | 외부 에셋 라이선스 기록 |
+| `tools/sim/` | 경제 시뮬레이터 (표준 라이브러리만 사용): `python tools/sim/econ.py all`, `exp_curve.py`, `income.py`, `coin.py`, `burst.py`, `cut_score.py` 를 각각 실행하면 표가 나온다 |
 
 상세한 게임 시스템, 밸런스, UI/UX, 캐릭터, 레시피 및 기술 설계는 GDD를 참고합니다.
 
 ## ⚖️ 에셋 및 라이선스
 
-- 직접 제작한 스프라이트 및 게임 에셋을 우선 사용합니다.
-- 외부 에셋 사용 시 라이선스와 상업적 이용 가능 여부를 확인합니다.
+- 픽셀 스프라이트·타일·UI 도트는 `tools/art/`의 생성 스크립트로 Claude가 생성하고, 검수를 통과한 것만 사용합니다. 생성 기록은 `art/generated/LOG.md`에 남깁니다.
+- 외부 에셋(폰트·오디오) 사용 시 라이선스와 상업적 이용 가능 여부를 확인합니다.
 - 외부 에셋의 출처, 다운로드 날짜, 라이선스 정보를 별도 로그에 기록합니다.
 - 폰트 및 오디오 에셋은 출시 전 라이선스를 재확인합니다.
 
