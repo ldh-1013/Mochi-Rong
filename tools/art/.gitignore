@@ -1,0 +1,2 @@
+# 생성 스크립트 출력물은 커밋하지 않는다. 검수를 통과한 PNG만 Assets/_Game/Art/Sprites/로 옮겨 커밋한다.
+out/

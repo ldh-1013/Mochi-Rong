@@ -1,0 +1,66 @@
+{
+  "_설명": "모찌롱 팔레트 확정본 v1. art/reference/v0.1 PNG에서 실제로 쓰인 39색(알파 포함)에 용도 이름을 붙였다. 새 생성기(`<분류>_gen.py`)와 Unity(C#)는 이 파일을 읽고, validate.py가 모든 픽셀이 여기 있는 색인지 검사한다. (make_sprites.py는 v0.1과 같은 결과를 위해 색을 코드에 직접 적어 둔 예외이고, 어긋나면 validate.py가 잡는다.) 색 표기: 불투명은 #rrggbb, 반투명은 #rrggbbaa(aa = 알파 16진수). 새 색이 필요하면 GDD 2.3 표에 먼저 넣고 여기에 추가한다.",
+  "version": 1,
+  "source": "art/reference/v0.1 (2026-11-30 추출, 39색)",
+  "colors": {
+    "ink.outline":               "#3b2630",
+    "ink.eye":                   "#2a1a22",
+    "white.highlight":           "#ffffff",
+    "face.blush":                "#ff8fa3",
+
+    "skin.plain.base":           "#f8f1e7",
+    "skin.plain.shade":          "#e2d3c0",
+    "skin.plain.deep":           "#c7b29c",
+
+    "skin.strawberry.base":      "#ffd0da",
+    "skin.strawberry.shade":     "#f5a7b8",
+    "skin.strawberry.deep":      "#dc8199",
+    "skin.strawberry.hi":        "#fff0f3",
+
+    "skin.mugwort.base":         "#b9d98f",
+    "skin.mugwort.shade":        "#93bd6c",
+    "skin.mugwort.deep":         "#74a050",
+    "skin.mugwort.hi":           "#e4f5c9",
+
+    "skin.pumpkin.base":         "#ffd98a",
+    "skin.pumpkin.shade":        "#f5b95c",
+    "skin.pumpkin.deep":         "#dc9640",
+    "skin.pumpkin.hi":           "#fff2c8",
+
+    "skin.blacksesame.base":     "#a8765a",
+    "skin.blacksesame.shade":    "#875a43",
+    "skin.blacksesame.deep":     "#6a4232",
+    "skin.blacksesame.hi":       "#d1a184",
+
+    "fruit.strawberry.base":     "#ff4d6a",
+    "fruit.strawberry.shade":    "#d92f50",
+    "fruit.strawberry.core":     "#ffb3c0",
+    "fruit.strawberry.seed":     "#ffe27a",
+
+    "leaf.strawberry":           "#6cc04a",
+    "leaf.mugwort":              "#5fae46",
+    "leaf.shade":                "#3f8f33",
+
+    "topping.sugarpowder":       "#fff6ea",
+
+    "section.filling.base":      "#f3e2c7",
+    "section.filling.shade":     "#dcc39e",
+    "section.skin.v01.base":     "#fbf6ee",
+    "section.skin.v01.shade":    "#e6d8c6",
+
+    "shadow.ground":             "#00000037",
+    "fx.puff.base":              "#ffffffeb",
+    "fx.puff.shade":             "#efe6dac8",
+    "fx.sparkle":                "#fff4a8"
+  },
+  "notes": {
+    "white.highlight": "기본 찹쌀 피의 하이라이트(HI)와 반짝 점을 겸한다. 순백 사용은 이 용도만 허용 (GDD 2.3)",
+    "skin.pumpkin": "v0.1 이름은 mango. 게임 재료 이름은 단호박 (GDD 2.3)",
+    "skin.blacksesame": "v0.1 이름은 choco. 게임 재료 이름은 흑임자 (GDD 2.3)",
+    "fruit.strawberry.seed": "별(GDD 2.3 하트/별의 #ffe27a)과 같은 색",
+    "section.filling": "단면 기본 속색(백앙금). 재료가 아니라 속 A가 없을 때·v0.1 단면에 쓰는 기본 속색 (GDD 2.3, 4.11)",
+    "section.skin.v01": "v0.1 단면 레퍼런스에만 쓰인 피 색. 새 단면은 해당 모찌의 피 팔레트(skin.*)를 쓴다 (GDD 4.11)",
+    "shadow.ground": "발밑 그림자. 순흑 금지의 유일한 예외 (알파 0x37 = 55, 약 22%) (GDD 2.5)",
+    "fx.puff": "밀가루 퐁 이펙트. 외곽선 없음·반투명 허용 (GDD 2.4 예외)"
+  }
+}

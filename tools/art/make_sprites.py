@@ -1,14 +1,21 @@
 """
-MOCHI RONG 픽셀 스프라이트 생성기
+MOCHI RONG 픽셀 스프라이트 생성기 (v0.1 기준 스크립트)
 - 모든 스프라이트는 32x32 픽셀, 투명 배경 PNG
 - 몸통 모양(타원) -> 명암(하이라이트/그림자) -> 외곽선 -> 얼굴 순서로 한 픽셀씩 찍는다
-- Unity 설정: Pixels Per Unit 32, Filter Mode Point, Compression None
+- Unity 설정: Pixels Per Unit 32, Filter Mode Point, Compression None, Mip Maps OFF
+- 위치: tools/art/make_sprites.py (예전 위치 art/reference/make_sprites.py에서 옮김)
+- 출력: 실행 위치와 상관없이 항상 tools/art/out/v0.1/ 아래에 만든다.
+        결과는 art/reference/v0.1/의 레퍼런스 PNG와 같아야 한다 (레퍼런스 폴더는 덮어쓰지 않는다).
+- 필요 패키지: Pillow (pip install pillow)
+- 색 값은 v0.1과 같게 유지한다. 모든 색은 tools/art/palette.json에 있고, validate.py로 확인한다.
 """
 from PIL import Image
 import os
 
 W = H = 32
-OUT = "sprites"
+HERE = os.path.dirname(os.path.abspath(__file__))           # 이 스크립트가 있는 폴더 (tools/art)
+OUT_ROOT = os.path.join(HERE, "out", "v0.1")                 # 고정 출력 폴더
+OUT = os.path.join(OUT_ROOT, "sprites")                      # 개별 PNG·시트
 os.makedirs(OUT, exist_ok=True)
 
 def hexc(h, a=255):
@@ -311,5 +318,5 @@ for i, r in enumerate(rows):
             pp[xx, yy] = hexc("9fd36d") if (xx // 16 + yy // 16) % 2 else hexc("93c962")
     prev.alpha_composite(big, (32, y))
     y += big.height + 32
-prev.convert("RGB").save("preview_x8.png")
+prev.convert("RGB").save(os.path.join(OUT_ROOT, "preview_x8.png"))   # 미리보기도 고정 폴더에
 print("done", os.listdir(OUT))
