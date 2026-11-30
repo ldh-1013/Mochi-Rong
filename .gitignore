@@ -1,0 +1,57 @@
+# Unity official .gitignore (core entries)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+!/[Aa]ssets/**/*.meta
+
+# Uncomment if using Addressables / StreamingAssets build output
+# /[Aa]ssets/AddressableAssetsData/*/*.bin*
+# /[Aa]ssets/StreamingAssets/aa*
+
+# IDE / generated project files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity-generated
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle / Android
+/[Aa]ssets/Plugins/Android/*.tmp
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
