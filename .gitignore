@@ -52,6 +52,8 @@ crashlytics-build.properties
 # Gradle / Android
 /[Aa]ssets/Plugins/Android/*.tmp
 *.keystore
+*.jks
+*.keystore.*
 
 # OS
 .DS_Store
