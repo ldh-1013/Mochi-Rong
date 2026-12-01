@@ -1,7 +1,7 @@
 {
-  "_설명": "모찌롱 팔레트 확정본 v1. art/reference/v0.1 PNG에서 실제로 쓰인 39색(알파 포함)에 용도 이름을 붙였다. 새 생성기(`<분류>_gen.py`)와 Unity(C#)는 이 파일을 읽고, validate.py가 모든 픽셀이 여기 있는 색인지 검사한다. (make_sprites.py는 v0.1과 같은 결과를 위해 색을 코드에 직접 적어 둔 예외이고, 어긋나면 validate.py가 잡는다.) 색 표기: 불투명은 #rrggbb, 반투명은 #rrggbbaa(aa = 알파 16진수). 새 색이 필요하면 GDD 2.3 표에 먼저 넣고 여기에 추가한다.",
-  "version": 1,
-  "source": "art/reference/v0.1 (2026-11-30 추출, 39색)",
+  "_설명": "모찌롱 팔레트 확정본 v1. art/reference/v0.1 PNG에서 실제로 쓰인 39색(알파 포함)에 용도 이름을 붙였고, 2026-12-01에 GDD 2.7 이펙트(코인·젬·하트 팝, 큰 연출 스냅)용 7색을 더해 46색이다. 동시 사용 한도는 48색(GDD 2.3). 새 생성기(`<분류>_gen.py`)와 Unity(C#)는 이 파일을 읽고, validate.py가 모든 픽셀이 여기 있는 색인지 검사한다. (make_sprites.py는 v0.1과 같은 결과를 위해 색을 코드에 직접 적어 둔 예외이고, 어긋나면 validate.py가 잡는다.) 색 표기: 불투명은 #rrggbb, 반투명은 #rrggbbaa(aa = 알파 16진수). 새 색이 필요하면 GDD 2.3 표에 먼저 넣고 여기에 추가한다.",
+  "version": 2,
+  "source": "art/reference/v0.1 (2026-11-30 추출, 39색) + GDD 2.3 배경·UI 색에서 골드 3단·말랑젬 3단·하트 (2026-12-01 추가, 7색) = 46색",
   "colors": {
     "ink.outline":               "#3b2630",
     "ink.eye":                   "#2a1a22",
@@ -51,7 +51,15 @@
     "shadow.ground":             "#00000037",
     "fx.puff.base":              "#ffffffeb",
     "fx.puff.shade":             "#efe6dac8",
-    "fx.sparkle":                "#fff4a8"
+    "fx.sparkle":                "#fff4a8",
+
+    "ui.gold.base":             "#ffd23f",
+    "ui.gold.shade":            "#e09a1f",
+    "ui.gold.hi":               "#fff3a0",
+    "ui.gem.base":              "#c9a7ff",
+    "ui.gem.shade":             "#9a74e0",
+    "ui.gem.hi":                "#efe3ff",
+    "ui.heart":                 "#ff6b81"
   },
   "notes": {
     "white.highlight": "기본 찹쌀 피의 하이라이트(HI)와 반짝 점을 겸한다. 순백 사용은 이 용도만 허용 (GDD 2.3)",
@@ -61,6 +69,9 @@
     "section.filling": "단면 기본 속색(백앙금). 재료가 아니라 속 A가 없을 때·v0.1 단면에 쓰는 기본 속색 (GDD 2.3, 4.11)",
     "section.skin.v01": "v0.1 단면 레퍼런스에만 쓰인 피 색. 새 단면은 해당 모찌의 피 팔레트(skin.*)를 쓴다 (GDD 4.11)",
     "shadow.ground": "발밑 그림자. 순흑 금지의 유일한 예외 (알파 0x37 = 55, 약 22%) (GDD 2.5)",
-    "fx.puff": "밀가루 퐁 이펙트. 외곽선 없음·반투명 허용 (GDD 2.4 예외)"
+    "fx.puff": "밀가루 퐁 이펙트. 외곽선 없음·반투명 허용 (GDD 2.4 예외)",
+    "ui.gold": "골드 코인 3단 (기본/어둠/밝음). 코인 팝·HUD 골드·큰 연출 스냅의 금색 램프 (GDD 2.3 배경·UI 색, 2.7). 금빛 별사탕 제안색과 같은 값",
+    "ui.gem": "말랑젬 3단 (기본/어둠/밝음, 라벤더). 젬 팝·HUD 젬 (GDD 2.3, 2.7)",
+    "ui.heart": "하트 1색 (GDD 2.3 하트 / 별의 하트). 하트 팝의 그림자·하이라이트 색은 GDD 2.3에 정의가 없어 [미정]. 생성 때 fruit.strawberry.shade·white.highlight를 쓸지 2.3에서 먼저 정한다"
   }
 }

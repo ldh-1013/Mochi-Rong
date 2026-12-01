@@ -267,7 +267,7 @@ Assets/
 | 문서 | 설명 |
 |---|---|
 | `README.md` | 프로젝트 소개 및 개발 정보 |
-| `docs/MOCHIRONG_GDD_v1.2.md` | 모찌롱 상세 게임 기획서 |
+| `docs/MOCHIRONG_GDD_v1.3.md` | 모찌롱 상세 게임 기획서 |
 | `docs/MOCHIRONG_Monetization_v0.3.md` | 수익화 전략 기획서 |
 | `docs/asset_license_log.csv` | 외부 에셋 라이선스 기록 |
 | `tools/sim/` | 경제 시뮬레이터 (표준 라이브러리만 사용): `python tools/sim/econ.py all`, `exp_curve.py`, `income.py`, `coin.py`, `burst.py`, `cut_score.py` 를 각각 실행하면 표가 나온다 |
