@@ -25,3 +25,34 @@ framework:
 # here. `/project-settings --local <key>=<value>` writes there; `/project-settings <key>=<value>`
 # edits this file. See `.claude/docs/config-resolution.md` for the full
 # precedence order.
+
+engine:
+  name: "Unity"
+  version: "6000.3.29f1"
+  language: "C#"
+  rendering: "URP"
+  physics: "PhysX"
+  path: "C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe"
+
+specialists:
+  code: "unity-specialist"
+  shader: "unity-shader-specialist"
+  ui: "unity-ui-specialist"
+  additional: ["unity-addressables-specialist"]   # unity-dots-specialist 제외: Assets/CLAUDE.md에서 DOTS/ECS를 쓰지 않음
+
+naming:
+  classes: PascalCase
+  variables: camelCase
+  constants: SCREAMING_SNAKE   # UNVERIFIED — not sourceable from
+                               # docs/engine-reference/unity/; confirm before relying on it
+  signals: "PascalCase On<Event>"
+  files: PascalCase
+  scenes: PascalCase
+
+commands:
+  # TODO: build — Android 빌드 스크립트(-executeMethod)는 기술 검증 주(T1~T7) 중 만든다. 그 전에는 명령을 적지 않는다 (문서로 확인되지 않은 명령은 쓰지 않는 규칙).
+  build: "[TO BE CONFIGURED]"
+  test: '"C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe" -batchmode -runTests -projectPath . -testPlatform EditMode -testResults test-results/editmode.xml'
+  # TODO: run — 이 게임은 Android 대상이라 데스크톱 실행 파일 명령을 적지 않는다. 실기기·에뮬레이터 실행 방법이 정해지면 /project-settings로 채운다.
+  run: "[TO BE CONFIGURED]"
+  smoke: '"C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe" -batchmode -quit -projectPath . -logFile -'

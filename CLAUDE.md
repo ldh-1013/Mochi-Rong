@@ -12,7 +12,7 @@ Claude Code 서브에이전트 49개로 운영하는 인디 게임 개발 프레
 
 ## 기술 스택
 
-- **엔진**: Unity (URP 2D), 버전은 Unity 프로젝트를 만든 뒤 `/setup-engine unity`로 확정
+- **엔진**: Unity 6000.3.29f1 (6.3 LTS, URP 2D). 2026-12-01 `/setup-engine unity 6000.3.29f1`로 확정
 - **언어**: C#
 - **대상 플랫폼**: 모바일 (Android/iOS)
 - **버전 관리**: Git, 트렁크 기반 개발. Unity 에셋은 Git LFS 사용
@@ -44,6 +44,7 @@ Claude Code 서브에이전트 49개로 운영하는 인디 게임 개발 프레
 <!-- ENGINE-REFERENCE-IMPORT: 아래 줄은 엔진별 항목이다. 엔진이 정해지기 전에는 비어 있다.
      /setup-engine, 기록 단계, /project-settings(engine.name)가
      @docs/engine-reference/<engine>/VERSION.md 를 여기에 쓴다. -->
+@docs/engine-reference/unity/VERSION.md
 
 
 ## 기술 설정

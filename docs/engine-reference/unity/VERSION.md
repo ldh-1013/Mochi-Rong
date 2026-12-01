@@ -2,12 +2,12 @@
 
 | Field | Value |
 |-------|-------|
-| **Engine Version** | Unity 6.3 LTS |
-| **Installed at pin time** | NOT DETERMINED — `/setup-engine` §3 probes the installed editor and records the result here. |
+| **Engine Version** | Unity 6.3 LTS (6000.3.29f1) |
+| **Installed at pin time** | 6000.3.29f1 (96d2fe17529c). 2026-12-01에 `C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe -version`이 `6000.3.29f1`로 응답했고 핀 버전과 일치한다 |
 | **Release Date** | December 2025 |
-| **Latest editor on the pinned line** | 6000.3.26f1 (Oct 8, 2026) |
-| **Project Pinned** | 2026-02-13 |
-| **Last Docs Verified** | 2026-10-17 (release timeline, newer releases, latest 6.3 LTS editor); 2026-02-13 (rest of directory) |
+| **Latest editor on the pinned line** | 6000.3.29f1 (Nov 19, 2026) — Unity release API 응답의 맨 앞 항목(출시일 내림차순). 읽은 부분에는 stream 값이 없어 LTS 여부는 이 응답만으로 확인하지 못했다. https://services.api.unity.com/unity/editor/release/v1/releases?stream=LTS&limit=25&order=RELEASE_DATE_DESC |
+| **Project Pinned** | 2026-12-01 (6000.3.29f1) |
+| **Last Docs Verified** | 2026-12-01 (latest 6.3 LTS editor, installed editor); 2026-10-17 (release timeline, newer releases); 2026-02-13 (rest of directory) |
 | **LLM Knowledge Cutoff** | May 2025 |
 
 ## Knowledge Gap Warning
@@ -62,7 +62,7 @@ supported "until the next release - in this case 6.7 - arrives" and that it
 "brings you one step closer to the 6.7 LTS". Editor versions and release dates
 come from Unity's release API
 https://services.api.unity.com/unity/editor/release/v1/releases (6.3 LTS first
-editor 6000.3.0f1 on Dec 3, 2025; latest 6000.3.26f1 on Oct 8, 2026). Upgrading
+editor 6000.3.0f1 on Dec 3, 2025; latest 6000.3.29f1 on Nov 19, 2026, per the 2026-12-01 re-check). Upgrading
 the pin is a decision for when 6.7 LTS ships and `/setup-engine` re-pins; until
 then new projects stay on 6.3 LTS.
 
