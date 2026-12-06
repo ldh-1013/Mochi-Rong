@@ -26,6 +26,7 @@
 | v1.3 개인정보 결정 | 2026-12-06 | 결정 D1~D4: MVP에도 Firebase Analytics·Crashlytics(0.1·17.1), 분석 이벤트에 사용자 ID·속성 없음(17.10), 푸시는 로컬 알림만(16.2), 공유는 시스템 공유만·갤러리 저장은 [후속](4.5). 개인정보·Play 문서는 `docs/release/` |
 | v1.3 이름 확정 | 2026-12-06 | 회사 이름 Elysium Works, Android 패키지 이름 `com.elysiumworks.mochirong` 확정(1장 표). 이전 값은 폐기. 공개 연락 이메일은 `docs/release/DATA_HANDLING.md`에 기록 |
 | v1.3 D5·D6 결정 | 2026-12-06 | D5: Crashlytics는 SDK 기본 수집만, 사용자 ID·사용자 지정 키·로그 없음 (17.10). D6: MVP에서 Firebase Analytics 광고 ID 수집을 끄기로 결정 (구현 전 결정, 병합 매니페스트로 검증 필요). 1.0 AdMob 도입 때 재결정 [후속] |
+| v1.3 서명 시점 기록 | 2026-12-06 | 18.1에 키스토어 시점 문구를 **새로 적음** (기존 GDD에는 이 문구가 없었다): T1~T6 기기 빌드는 Unity 기본 디버그 서명, 커스텀 키스토어는 T7 전 또는 Play 업로드 전에 사용자가 직접 만들고, 업로드 키스토어는 Claude Code 환경에 두지 않음 |
 
 ## 목차
 
@@ -3756,7 +3757,8 @@ public class PixelSnap : MonoBehaviour
 | T9 | **UGS 무료 사용 한도·요금 확인** (Cloud Save·Authentication) | 1주 차에 Unity 공식 문서로 확인한 한도·요금·데이터 크기 제한을 17.6에 날짜와 출처 링크와 함께 기록. 예상 DAU에서 무료 한도 안인지 판단 | 한도가 모자라면 저장 크기를 줄이거나(앨범·설정 제외 이미 적용) 방식을 바꾼다 |
 
 - 각 항목의 스크린샷은 `production/qa/evidence/week1/`에 남긴다.
-- **Android 빌드 (2026-12-01):** `Assets/_Game/Scripts/Editor/BuildScript.cs`의 `BuildAndroid`(`commands.build`). 개발 빌드 APK가 기본이고 AAB는 옵션이다. 키스토어 경로·비밀번호·별칭은 환경 변수로만 받고(`MOCHIRONG_KEYSTORE_PATH`, `MOCHIRONG_KEYSTORE_PASS`, `MOCHIRONG_KEYALIAS_NAME`, `MOCHIRONG_KEYALIAS_PASS`), 키스토어 파일은 저장소와 OneDrive 밖에 둔다 (`.gitignore`에 `*.keystore`·`*.jks`·`*.keystore.*`).
+- **Android 빌드 (2026-12-01, 서명 규칙 2026-12-06 수정):** `Assets/_Game/Scripts/Editor/BuildScript.cs`의 `BuildAndroid`(`commands.build`). 개발 빌드 APK가 기본이고 AAB는 옵션이다. **APK 기본은 환경 변수가 필요 없고** Unity 기본 디버그 서명을 쓴다 (Play 업로드 불가, 로그에 한 줄 남김). **AAB 빌드(`MOCHIRONG_BUILD_AAB=1` 또는 `-aab`)이거나 `MOCHIRONG_USE_CUSTOM_KEYSTORE=1`일 때만** 키스토어 경로·비밀번호·별칭을 환경 변수 4개로 받는다 (`MOCHIRONG_KEYSTORE_PATH`, `MOCHIRONG_KEYSTORE_PASS`, `MOCHIRONG_KEYALIAS_NAME`, `MOCHIRONG_KEYALIAS_PASS`). 하나라도 없거나 일부만 설정돼 있으면 `BuildPlayer` 호출 전에 실패한다. 키스토어 파일은 저장소와 OneDrive 밖에 둔다 (`.gitignore`에 `*.keystore`·`*.jks`·`*.keystore.*`).
+- **서명 시점 (2026-12-06, 새로 적음):** T1~T6 기기 빌드는 Unity 기본 디버그 서명을 쓰고, 커스텀 키스토어는 T7(Play 게임즈 OAuth SHA-1 등록) 전 또는 Play 업로드 전에 사용자가 직접 만든다. 업로드 키스토어는 Claude Code 환경에 두지 않는다.
 - T7·T9는 광고·IAP·클라우드가 1.0 범위라 MVP 일정에는 넣지 않고 **1주 차에 호환성과 한도만 먼저 확인**한다 (빈 프로젝트에서 로그인·저장 왕복). 실제 연동은 1.0 작업 때 한다. **UGS의 무료 한도·요금 숫자는 17.6에만 적는다** (T9 결과, 조회일 2026-12-01).
 
 ### 18.2 우선순위 표

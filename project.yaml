@@ -50,7 +50,7 @@ naming:
   scenes: PascalCase
 
 commands:
-  # build: 개발 빌드 APK. 키스토어는 환경 변수 MOCHIRONG_KEYSTORE_PATH, MOCHIRONG_KEYSTORE_PASS, MOCHIRONG_KEYALIAS_NAME, MOCHIRONG_KEYALIAS_PASS로만 받는다 (Assets/_Game/Scripts/Editor/BuildScript.cs, GDD 18.1). AAB는 MOCHIRONG_BUILD_AAB=1
+  # build: 개발 빌드 APK. 기본은 환경 변수 없이 Unity 기본 디버그 서명 (Play 업로드 불가). AAB(MOCHIRONG_BUILD_AAB=1) 또는 MOCHIRONG_USE_CUSTOM_KEYSTORE=1일 때만 MOCHIRONG_KEYSTORE_PATH, MOCHIRONG_KEYSTORE_PASS, MOCHIRONG_KEYALIAS_NAME, MOCHIRONG_KEYALIAS_PASS 4개가 모두 필요하다 (Assets/_Game/Scripts/Editor/BuildScript.cs, GDD 18.1)
   build: '"C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe" -batchmode -quit -projectPath . -buildTarget Android -executeMethod MochiRong.EditorTools.BuildScript.BuildAndroid -logFile -'
   test: '"C:/Program Files/Unity/Hub/Editor/6000.3.29f1/Editor/Unity.exe" -batchmode -runTests -projectPath . -testPlatform EditMode -testResults test-results/editmode.xml'
   # TODO: run — 이 게임은 Android 대상이라 데스크톱 실행 파일 명령을 적지 않는다. 실기기·에뮬레이터 실행 방법이 정해지면 /project-settings로 채운다.
