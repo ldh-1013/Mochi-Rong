@@ -1,0 +1,36 @@
+[
+ {
+  "file": "s24_1080x2340_t12.png",
+  "size": "1080x2340",
+  "size_ok": true,
+  "notes": [],
+  "frame_bbox": [
+   0,
+   210,
+   1079,
+   2129
+  ],
+  "scale_measured": [
+   4.0,
+   4.0
+  ],
+  "scale": 4,
+  "scale_ok": true,
+  "margins_lr": [
+   0,
+   0
+  ],
+  "margins_tb": [
+   210,
+   210
+  ],
+  "centered_ok": true,
+  "block_mismatch": 0,
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 1,
+   "differing_px": 471600
+  }
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "file": "s24_1080x2340.png",
+  "size": "1080x2340",
+  "size_ok": true,
+  "notes": [
+   "프레임 1080x2340px가 270x480의 같은 정수 배가 아님"
+  ],
+  "unrendered_band_px": {
+   "top": 0,
+   "bottom": 0,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   0,
+   0,
+   1079,
+   2339
+  ],
+  "scale_measured": [
+   4.0,
+   4.875
+  ],
+  "scale": null,
+  "scale_ok": false,
+  "centered_ok": false,
+  "thickness_ok": false,
+  "mid_color_px": null,
+  "block_mismatch": null,
+  "passed": false
+ }
+]

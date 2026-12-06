@@ -4,12 +4,6 @@
   "size": "1080x1920",
   "size_ok": true,
   "notes": [],
-  "unrendered_band_px": {
-   "top": 0,
-   "bottom": 0,
-   "left": 0,
-   "right": 0
-  },
   "frame_bbox": [
    0,
    0,
@@ -31,26 +25,19 @@
    0
   ],
   "centered_ok": true,
-  "frame_clipped": false,
-  "thickness_ok": true,
-  "thickness_problems": [],
-  "mid_color_px": 0,
   "block_mismatch": 0,
-  "passed": true
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 0,
+   "differing_px": 0
+  }
  },
  {
   "file": "1080x2340.png",
   "size": "1080x2340",
   "size_ok": true,
-  "notes": [
-   "미렌더 띠(투명) 위2 아래2 왼0 오른0px - 판정 기준 아님, 측정값"
-  ],
-  "unrendered_band_px": {
-   "top": 2,
-   "bottom": 2,
-   "left": 0,
-   "right": 0
-  },
+  "notes": [],
   "frame_bbox": [
    0,
    210,
@@ -72,24 +59,19 @@
    210
   ],
   "centered_ok": true,
-  "frame_clipped": false,
-  "thickness_ok": true,
-  "thickness_problems": [],
-  "mid_color_px": 0,
   "block_mismatch": 0,
-  "passed": true
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 0,
+   "differing_px": 0
+  }
  },
  {
   "file": "1080x2400.png",
   "size": "1080x2400",
   "size_ok": true,
   "notes": [],
-  "unrendered_band_px": {
-   "top": 0,
-   "bottom": 0,
-   "left": 0,
-   "right": 0
-  },
   "frame_bbox": [
    0,
    240,
@@ -111,24 +93,19 @@
    240
   ],
   "centered_ok": true,
-  "frame_clipped": false,
-  "thickness_ok": true,
-  "thickness_problems": [],
-  "mid_color_px": 0,
   "block_mismatch": 0,
-  "passed": true
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 0,
+   "differing_px": 0
+  }
  },
  {
   "file": "1440x3120.png",
   "size": "1440x3120",
   "size_ok": true,
   "notes": [],
-  "unrendered_band_px": {
-   "top": 0,
-   "bottom": 0,
-   "left": 0,
-   "right": 0
-  },
   "frame_bbox": [
    45,
    360,
@@ -150,24 +127,19 @@
    360
   ],
   "centered_ok": true,
-  "frame_clipped": false,
-  "thickness_ok": true,
-  "thickness_problems": [],
-  "mid_color_px": 0,
   "block_mismatch": 0,
-  "passed": true
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 0,
+   "differing_px": 0
+  }
  },
  {
   "file": "720x1280.png",
   "size": "720x1280",
   "size_ok": true,
   "notes": [],
-  "unrendered_band_px": {
-   "top": 0,
-   "bottom": 0,
-   "left": 0,
-   "right": 0
-  },
   "frame_bbox": [
    90,
    160,
@@ -189,11 +161,12 @@
    160
   ],
   "centered_ok": true,
-  "frame_clipped": false,
-  "thickness_ok": true,
-  "thickness_problems": [],
-  "mid_color_px": 0,
   "block_mismatch": 0,
-  "passed": true
+  "mid_color_px": 0,
+  "passed": true,
+  "measured_vs_source": {
+   "max_channel_diff": 0,
+   "differing_px": 0
+  }
  }
 ]
