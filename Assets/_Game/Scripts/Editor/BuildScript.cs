@@ -20,6 +20,7 @@ namespace MochiRong.EditorTools
     ///  - 4개 중 일부만 설정된 경우는 어느 경로에서든 에러로 끝낸다 (설정을 잘못 둔 채 디버그 서명으로 빌드되는 일을 막는다).
     ///  - AAB는 기본 디버그 서명으로 만들 수 없다 (환경 변수 4개가 있어야만 진행한다).
     ///  - 선택 환경 변수: MOCHIRONG_BUILD_OUTPUT(출력 파일 경로), MOCHIRONG_BUILD_DRYRUN=1(빌드 없이 점검만).
+    ///    MOCHIRONG_BUILD_SCENES(세미콜론으로 구분한 씬 경로): 있으면 Build Settings 대신 이 씬들로 빌드한다. 기술 검증 빌드용이고, 없으면 기존 동작 그대로다.
     ///  - 씬 목록은 Build Settings에서 켜져 있는 씬을 그대로 쓴다.
     ///  - 종료 코드: 성공 0, 실패(환경 변수 없음·키스토어 파일 없음·씬 없음·빌드 실패·예외) 1.
     ///  - 빌드가 끝나면 서명 관련 PlayerSettings를 원래 값으로 되돌려, 키스토어 경로가 ProjectSettings에 남지 않게 한다.
@@ -34,6 +35,7 @@ namespace MochiRong.EditorTools
         private const string EnvAab = "MOCHIRONG_BUILD_AAB";
         private const string EnvOutput = "MOCHIRONG_BUILD_OUTPUT";
         private const string EnvDryRun = "MOCHIRONG_BUILD_DRYRUN";
+        private const string EnvScenes = "MOCHIRONG_BUILD_SCENES";
 
         /// <summary>-executeMethod 대상. 결과에 따라 EditorApplication.Exit(0 또는 1)로 끝낸다.</summary>
         public static void BuildAndroid()
@@ -99,8 +101,21 @@ namespace MochiRong.EditorTools
                 }
             }
 
-            // 4) 씬: Build Settings에서 켜져 있는 것
+            // 4) 씬: 기본은 Build Settings에서 켜져 있는 것. MOCHIRONG_BUILD_SCENES가 있으면 그 목록(세미콜론 구분)으로 대신한다.
             string[] scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+            string sceneOverride = Environment.GetEnvironmentVariable(EnvScenes);
+            if (!string.IsNullOrEmpty(sceneOverride))
+            {
+                scenes = sceneOverride.Split(new[] { ';' }, StringSplitOptions.RemoveEmptyEntries).Select(p => p.Trim()).ToArray();
+                string[] missingScenes = scenes.Where(p => !File.Exists(p)).ToArray();
+                if (missingScenes.Length > 0)
+                {
+                    // 없는 씬이 있으면 BuildPlayer 호출 전에 실패한다 (경로만 출력)
+                    Debug.LogError("[BuildAndroid] " + EnvScenes + "의 씬 파일이 없다: " + string.Join(", ", missingScenes));
+                    return 1;
+                }
+                Debug.Log("[BuildAndroid] " + EnvScenes + "로 씬 목록을 바꿨다 (Build Settings 무시).");
+            }
             if (scenes.Length == 0)
             {
                 Debug.LogError("[BuildAndroid] Build Settings에 켜진 씬이 없다.");
