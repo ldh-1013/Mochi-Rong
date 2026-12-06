@@ -96,3 +96,6 @@ ehthumbs.db
 # === Test Output ===
 /reports/
 /test-results/
+
+# Unity Android 네이티브 빌드(Gradle/CMake) 임시 폴더
+/.utmp/
