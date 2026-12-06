@@ -25,6 +25,7 @@
 | v1.3 T9 기록 | 2026-12-01 | 17.6에 UGS Cloud Save 무료 한도·요금(조회일·링크)과 DAU 1천·1만·10만 시나리오 표 [제안]. 확인 필요 5건 표시, 저장 데이터 용량은 세이브 크기 값이 없어 미계산 |
 | v1.3 개인정보 결정 | 2026-12-06 | 결정 D1~D4: MVP에도 Firebase Analytics·Crashlytics(0.1·17.1), 분석 이벤트에 사용자 ID·속성 없음(17.10), 푸시는 로컬 알림만(16.2), 공유는 시스템 공유만·갤러리 저장은 [후속](4.5). 개인정보·Play 문서는 `docs/release/` |
 | v1.3 이름 확정 | 2026-12-06 | 회사 이름 Elysium Works, Android 패키지 이름 `com.elysiumworks.mochirong` 확정(1장 표). 이전 값은 폐기. 공개 연락 이메일은 `docs/release/DATA_HANDLING.md`에 기록 |
+| v1.3 D5·D6 결정 | 2026-12-06 | D5: Crashlytics는 SDK 기본 수집만, 사용자 ID·사용자 지정 키·로그 없음 (17.10). D6: MVP에서 Firebase Analytics 광고 ID 수집을 끄기로 결정 (구현 전 결정, 병합 매니페스트로 검증 필요). 1.0 AdMob 도입 때 재결정 [후속] |
 
 ## 목차
 
@@ -3705,6 +3706,8 @@ public class PixelSnap : MonoBehaviour
 
 - 광고·결제 이벤트의 상세 정의는 `docs/MOCHIRONG_Monetization_v0.3.md` 7.1 참고.
 - **사용자 식별 규칙 (D2, 2026-12-06):** 분석 이벤트에 `user_id`와 사용자 속성(user property)을 **붙이지 않는다** (`setUserId`·`setUserProperty`를 쓰지 않는다). 게임의 `playerId`·`deviceId`도 이벤트로 보내지 않는다. Firebase가 자동으로 만드는 앱 인스턴스 ID는 이 규칙과 별개다 (수집 내용은 `docs/release/DATA_HANDLING.md`).
+- **Crashlytics 수집 범위 (D5, 2026-12-06):** Crashlytics는 **SDK 기본 수집만** 쓴다 (스택 트레이스·앱 버전·기기 정보 등). 사용자 ID 설정, 사용자 지정 키, 사용자 지정 로그 기능은 **쓰지 않는다**. Unity SDK에서 이 기능들의 정확한 API 이름은 구현 때 확인한다.
+- **MVP 광고 ID 수집 (D6, 2026-12-06): MVP에서는 Firebase Analytics의 광고 ID 수집을 끈다.** 이것은 **구현 전 결정**이다. 실제로 꺼졌는지는 **빌드 후 병합된 `AndroidManifest.xml`(그리고 `AD_ID` 권한이 남는지)로 확인하는 항목**이고, 확인 전에는 꺼졌다고 쓰지 않는다. 끄는 방법은 Firebase 문서의 `google_analytics_adid_collection_enabled=false` 매니페스트 설정이 후보이며 Unity에서 넣는 방법은 구현 때 확인한다. **[후속]** 1.0에서 AdMob을 넣을 때 광고 ID 취급을 다시 정한다 (`docs/release/DATA_HANDLING.md` 3장).
 - **개인정보**: 이름·정확한 위치 등은 보내지 않는다. 광고 ID 사용은 스토어 데이터 안전 섹션에 명시.
 
 ### 17.11 테스트 계획
