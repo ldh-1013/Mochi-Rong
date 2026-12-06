@@ -1,0 +1,6 @@
+해상도	PPC.pixelRatio	orthographicSize	camera.pixelRect	저장 파일
+1080x1920	4	7.5	(x:0.00, y:0.00, width:1080.00, height:1920.00)	production/qa/evidence/week1/T1/editor/1080x1920.png
+1080x2340	4	9.125	(x:0.00, y:2.00, width:1080.00, height:2336.00)	production/qa/evidence/week1/T1/editor/1080x2340.png
+1080x2400	4	9.375	(x:0.00, y:0.00, width:1080.00, height:2400.00)	production/qa/evidence/week1/T1/editor/1080x2400.png
+720x1280	2	10	(x:0.00, y:0.00, width:720.00, height:1280.00)	production/qa/evidence/week1/T1/editor/720x1280.png
+1440x3120	5	9.75	(x:0.00, y:0.00, width:1440.00, height:3120.00)	production/qa/evidence/week1/T1/editor/1440x3120.png

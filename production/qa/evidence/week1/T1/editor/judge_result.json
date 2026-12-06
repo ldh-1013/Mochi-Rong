@@ -1,0 +1,199 @@
+[
+ {
+  "file": "1080x1920.png",
+  "size": "1080x1920",
+  "size_ok": true,
+  "notes": [],
+  "unrendered_band_px": {
+   "top": 0,
+   "bottom": 0,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   0,
+   0,
+   1079,
+   1919
+  ],
+  "scale_measured": [
+   4.0,
+   4.0
+  ],
+  "scale": 4,
+  "scale_ok": true,
+  "margins_lr": [
+   0,
+   0
+  ],
+  "margins_tb": [
+   0,
+   0
+  ],
+  "centered_ok": true,
+  "frame_clipped": false,
+  "thickness_ok": true,
+  "thickness_problems": [],
+  "mid_color_px": 0,
+  "block_mismatch": 0,
+  "passed": true
+ },
+ {
+  "file": "1080x2340.png",
+  "size": "1080x2340",
+  "size_ok": true,
+  "notes": [
+   "미렌더 띠(투명) 위2 아래2 왼0 오른0px - 판정 기준 아님, 측정값"
+  ],
+  "unrendered_band_px": {
+   "top": 2,
+   "bottom": 2,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   0,
+   210,
+   1079,
+   2129
+  ],
+  "scale_measured": [
+   4.0,
+   4.0
+  ],
+  "scale": 4,
+  "scale_ok": true,
+  "margins_lr": [
+   0,
+   0
+  ],
+  "margins_tb": [
+   210,
+   210
+  ],
+  "centered_ok": true,
+  "frame_clipped": false,
+  "thickness_ok": true,
+  "thickness_problems": [],
+  "mid_color_px": 0,
+  "block_mismatch": 0,
+  "passed": true
+ },
+ {
+  "file": "1080x2400.png",
+  "size": "1080x2400",
+  "size_ok": true,
+  "notes": [],
+  "unrendered_band_px": {
+   "top": 0,
+   "bottom": 0,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   0,
+   240,
+   1079,
+   2159
+  ],
+  "scale_measured": [
+   4.0,
+   4.0
+  ],
+  "scale": 4,
+  "scale_ok": true,
+  "margins_lr": [
+   0,
+   0
+  ],
+  "margins_tb": [
+   240,
+   240
+  ],
+  "centered_ok": true,
+  "frame_clipped": false,
+  "thickness_ok": true,
+  "thickness_problems": [],
+  "mid_color_px": 0,
+  "block_mismatch": 0,
+  "passed": true
+ },
+ {
+  "file": "1440x3120.png",
+  "size": "1440x3120",
+  "size_ok": true,
+  "notes": [],
+  "unrendered_band_px": {
+   "top": 0,
+   "bottom": 0,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   45,
+   360,
+   1394,
+   2759
+  ],
+  "scale_measured": [
+   5.0,
+   5.0
+  ],
+  "scale": 5,
+  "scale_ok": true,
+  "margins_lr": [
+   45,
+   45
+  ],
+  "margins_tb": [
+   360,
+   360
+  ],
+  "centered_ok": true,
+  "frame_clipped": false,
+  "thickness_ok": true,
+  "thickness_problems": [],
+  "mid_color_px": 0,
+  "block_mismatch": 0,
+  "passed": true
+ },
+ {
+  "file": "720x1280.png",
+  "size": "720x1280",
+  "size_ok": true,
+  "notes": [],
+  "unrendered_band_px": {
+   "top": 0,
+   "bottom": 0,
+   "left": 0,
+   "right": 0
+  },
+  "frame_bbox": [
+   90,
+   160,
+   629,
+   1119
+  ],
+  "scale_measured": [
+   2.0,
+   2.0
+  ],
+  "scale": 2,
+  "scale_ok": true,
+  "margins_lr": [
+   90,
+   90
+  ],
+  "margins_tb": [
+   160,
+   160
+  ],
+  "centered_ok": true,
+  "frame_clipped": false,
+  "thickness_ok": true,
+  "thickness_problems": [],
+  "mid_color_px": 0,
+  "block_mismatch": 0,
+  "passed": true
+ }
+]
