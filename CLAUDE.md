@@ -28,7 +28,9 @@ Claude Code 서브에이전트 49개로 운영하는 인디 게임 개발 프레
 2. **예시 코드에는 동작 설명 주석을 충분히 넣는다.** 주석도 한국어로 쓴다.
 3. **Git**
    - 커밋과 push는 **올릴 내용(변경 파일 목록)을 먼저 보여주고 사용자 확인을 받은 뒤에** 실행한다.
+   - **`git add`는 경로를 지정해서만 한다** (`git add .`·`-A` 금지). `Library`, `Logs`, `UserSettings`, `Temp`, `tools/art/out/`, 옛 폴더, `My project/`, `My project (1)/`, `모찌롱/`은 add하지 않는다.
    - **force push는 금지**한다. `reset --hard`, 원격 브랜치 삭제처럼 되돌릴 수 없는 명령도 쓰지 않는다.
+   - **커밋 메시지에는 `Co-Authored-By` 줄과 `Claude-Session` 줄을 넣지 않는다** (제목과 본문만 쓴다). Claude/Anthropic 관련 끝 줄도 넣지 않는다. 이미 push된 커밋은 바꾸지 않는다 (이력 재작성·force push 금지). (2026-12-07)
 4. **픽셀 스프라이트, 타일, UI 도트는 `tools/art/`의 생성 스크립트로 Claude가 생성할 수 있다. 사진형·일러스트형 이미지 생성은 하지 않는다.** 생성한 픽셀 아트는 `tools/art/validate.py`를 통과하고 사용자가 검수한 뒤에만 프로젝트에 넣고, `art/generated/LOG.md`에 기록한다 (GDD 2.9). 그 밖의 이미지가 필요하면 사용자에게 먼저 확인하고, 사용자가 직접 찾으라고 한 경우에만 웹에서 찾은 실제 자료를 쓰며 출처와 라이선스를 기록한다.
 5. **이 프로젝트의 작업 폴더는 `C:\Users\ohhhm\Desktop\Mochi-Rong` 하나뿐이다.** 파일 검색도 이 폴더 안으로만 한정한다.
 6. **이전 폴더 `C:\Users\ohhhm\Mochi-Rong`는 사용하지 않는다.** 읽기 전용 참고도 사용자가 요청할 때만 한다.
