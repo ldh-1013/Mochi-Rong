@@ -23,6 +23,8 @@
 | v1.3 문구 정리 | 2026-12-01 | 최종 점검 결과 반영(문구만, 새 규칙 없음): 17.1 Newtonsoft JSON을 필수 패키지로, 19장 #2(시즌 이벤트 1.2)·#12(1.0 시각 대응), 12.3 탭바 크기 표기, 수익화 문서 연결 표기, `art/reference/fx_motion_notes.md` 하트 팝 프레임 크기 |
 | v1.3 1주 차 준비 | 2026-12-01 | 1주 차 기술 검증 준비: 17.3에 `Scenes/Tech`·`Scripts/Editor` 추가, 18.1에 합격 기준 제안 승인(T1·T3·T4·T6)·T5 기기 기준 변경(실기기 2대 + 에디터 해상도)·T8 1주 차 제외·Android 빌드 스크립트와 키스토어 규칙 |
 | v1.3 T9 기록 | 2026-12-01 | 17.6에 UGS Cloud Save 무료 한도·요금(조회일·링크)과 DAU 1천·1만·10만 시나리오 표 [제안]. 확인 필요 5건 표시, 저장 데이터 용량은 세이브 크기 값이 없어 미계산 |
+| v1.3 개인정보 결정 | 2026-12-06 | 결정 D1~D4: MVP에도 Firebase Analytics·Crashlytics(0.1·17.1), 분석 이벤트에 사용자 ID·속성 없음(17.10), 푸시는 로컬 알림만(16.2), 공유는 시스템 공유만·갤러리 저장은 [후속](4.5). 개인정보·Play 문서는 `docs/release/` |
+| v1.3 이름 확정 | 2026-12-06 | 회사 이름 Elysium Works, Android 패키지 이름 `com.elysiumworks.mochirong` 확정(1장 표). 이전 값은 폐기. 공개 연락 이메일은 `docs/release/DATA_HANDLING.md`에 기록 |
 
 ## 목차
 
@@ -82,6 +84,7 @@
 | 공유 | 없음 ([공유] 버튼 숨김) | 단면 공유, 촬영 모드 | — | — | — |
 | 광고 | **없음** | **보상형 6종**, 전면광고 | — | — | — |
 | 결제 | **없음** | 젬 5종, 첫 구매 2배, 스타터, 승급 패키지(Stage 2·3), 광고 건너뛰기 패스, 코인 팩 | 멤버십, 승급 패키지(Stage 4) | — | 시즌 패스 |
+| 분석·크래시 | **Firebase Analytics + Crashlytics** (D1, 2026-12-06: 클로즈드 테스트에도 포함. 이벤트에 사용자 ID·속성 없음, 17.10) | 같음 | 같음 | 같음 | 같음 |
 | 저장 | 로컬 저장 | 클라우드 저장 (Play 게임즈 Saved Games, 안 되면 UGS Cloud Save, T7) | 서버 영수증 검증 검토 | — | iOS 저장 |
 | 연출·환경 | 시간대·날씨 없음(낮 고정) | 시간대·날씨 | — | 시즌 스킨, 시즌 도장 | — |
 | 서버 기능 | 없음 | **자체 서버 없음, 관리형 서비스(UGS) 1개만** (쿠폰·공지 제외, 이벤트 일정은 클라이언트 달력 16.4) | 쿠폰·공지·서버 시각·서버 영수증 검증 **검토** | — | — |
@@ -130,7 +133,7 @@
 
 | 항목 | 값 |
 |---|---|
-| 패키지 이름 | **`com.shycompany.mochirong`** (Android 패키지 이름. **출시 후 바꿀 수 없다**. iOS 번들 ID [1.3]도 같은 값을 쓴다) |
+| 패키지 이름 | **`com.elysiumworks.mochirong`** (2026-12-06 확정. 회사 이름 Elysium Works. Android 패키지 이름. **출시 후 바꿀 수 없다**. iOS 번들 ID [1.3]도 같은 값을 쓴다) |
 | Android | 8.0(API 26) 이상, RAM 3GB 권장 |
 | iOS | 14 이상 [1.3] |
 | 방향 | 세로 고정 (9:16 ~ 9:21 대응) |
@@ -906,7 +909,7 @@ y   0 ┌───────────────────────�
 - 별3이면 연출 길이가 **0.6초 더 길다** (스파클 추가, 모찌롱 환호).
 
 #### 4.5.5 SNS 공유 [1.0]
-- 결과 화면의 **[단면 공유]** 버튼 (MVP 빌드에서는 숨긴다): 단면 이미지를 270×270(×4배 정수 확대 = 1080×1080) PNG로 저장 + 선택적으로 모찌롱 로고 워터마크.
+- 결과 화면의 **[단면 공유]** 버튼 (MVP 빌드에서는 숨긴다): 단면 이미지를 270×270(×4배 정수 확대 = 1080×1080) PNG로 만들고 선택적으로 모찌롱 로고 워터마크를 넣는다. **공유는 시스템 공유 기능(공유 시트)만 쓴다 (D4, 2026-12-06).** 갤러리 저장 [후속]: 1.0 구현 때 저장소 권한 없이 되는 방식으로 정한다.
 - 별3 단면은 **단면 앨범**(도감 3번째 탭)에 자동 저장.
 
 ### 4.6 Step 5 — 포장·서빙 [MVP]
@@ -3241,6 +3244,7 @@ y  52 ┌─ 딸기 요거트 모찌 ─ NEW! ─┐      52–76   레시피 �
 - **광고성 알림 규칙:** ① 기본 OFF, 첫 동의 화면에서 따로 동의 ② 문구 맨 앞에 **"(광고)"** ③ **21:00~08:00 발송 금지** (야간 별도 동의는 받지 않는다) ④ 수신 거부는 설정 > 일반에서 언제든 (알림 안에는 설정 위치 안내). 정보성 알림도 하루 최대 2회, 조용한 시간 22:00~08:00을 지킨다.
 - 법적 요건은 **출시 전 KISA의 광고성 정보 전송 안내서로 확인**한다 (18.4). 이 문서는 법률 자문이 아니다.
 - 상품 구매를 유도하는 알림("지금 사면…")은 보내지 않는다 (수익화 4.3).
+- **알림은 로컬 알림만 쓴다 (D3, 2026-12-06).** Unity Mobile Notifications로 기기 안에서 예약한다. **서버 푸시(FCM)와 푸시 토큰은 쓰지 않는다.** 그래서 알림 시각은 앱이 마지막으로 예약한 값(예: 오프라인 가득 = 마지막 접속 + 상한 시간)에 따르고, 서버가 보내는 이벤트 알림은 없다.
 
 ### 16.3 복귀 유저 보상
 
@@ -3302,11 +3306,11 @@ y  52 ┌─ 딸기 요거트 모찌 ─ NEW! ─┐      52–76   레시피 �
 |---|---|
 | 엔진 | **Unity 6000.3.29f1 (6.3 LTS)** 로 고정. 업그레이드는 `/setup-engine`으로만 한다 |
 | 렌더 파이프라인 | **URP 2D Renderer** |
-| 필수 패키지 | 2D Sprite, **Pixel Perfect Camera(URP 내장)**, TextMeshPro, Localization, Mobile Notifications, Unity IAP, **Google Play Games 플러그인 [1.0, 로그인·Saved Games, T7에서 호환 확인]**, **Unity Gaming Services(Authentication·Cloud Save) [T7에서 Saved Games가 안 될 때, 한도·요금은 T9에서 확인]**, **Newtonsoft JSON(세이브 저장, 17.6. IL2CPP 보존은 17.2 `link.xml`)** |
+| 필수 패키지 | **[MVP부터]** 2D Sprite, **Pixel Perfect Camera(URP 내장)**, TextMeshPro, Localization, Mobile Notifications(시작 버전은 16.2에 표기가 없어 미정, 푸시는 로컬 알림만), **[1.0부터]** Unity IAP, **Google Play Games 플러그인 [1.0, 로그인·Saved Games, T7에서 호환 확인]**, **Unity Gaming Services(Authentication·Cloud Save) [T7에서 Saved Games가 안 될 때, 한도·요금은 T9에서 확인]**, **Newtonsoft JSON(세이브 저장, 17.6. IL2CPP 보존은 17.2 `link.xml`)** |
 | 입력 | **Input System 패키지 (EnhancedTouch)**. Active Input Handling = Input System Package (New) 하나만 (4.12.1) |
 | 선택 | DOTween(트윈) |
-| 광고 | **AdMob 기본**. 출시 후 수익이 의미 있어지면 미디에이션 검토 (수익화 문서 5.4) |
-| 분석·크래시 | Firebase Analytics + Crashlytics |
+| 광고 | **[1.0부터]** **AdMob 기본**. MVP에는 없다. 출시 후 수익이 의미 있어지면 미디에이션 검토 (수익화 문서 5.4) |
+| 분석·크래시 | **[MVP부터]** Firebase Analytics + Crashlytics (D1, 2026-12-06) |
 
 > 서드파티 에셋은 **라이선스 로그**(2.8)에 기록한다.
 
@@ -3700,6 +3704,7 @@ public class PixelSnap : MonoBehaviour
 | `session_start` / `session_end` | session_length, mochi_count |
 
 - 광고·결제 이벤트의 상세 정의는 `docs/MOCHIRONG_Monetization_v0.3.md` 7.1 참고.
+- **사용자 식별 규칙 (D2, 2026-12-06):** 분석 이벤트에 `user_id`와 사용자 속성(user property)을 **붙이지 않는다** (`setUserId`·`setUserProperty`를 쓰지 않는다). 게임의 `playerId`·`deviceId`도 이벤트로 보내지 않는다. Firebase가 자동으로 만드는 앱 인스턴스 ID는 이 규칙과 별개다 (수집 내용은 `docs/release/DATA_HANDLING.md`).
 - **개인정보**: 이름·정확한 위치 등은 보내지 않는다. 광고 ID 사용은 스토어 데이터 안전 섹션에 명시.
 
 ### 17.11 테스트 계획
