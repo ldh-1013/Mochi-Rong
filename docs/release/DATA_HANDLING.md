@@ -1,6 +1,7 @@
 # 모찌롱 데이터 처리 사실표 (개인정보처리방침·Play Data safety 초안용)
 
 - **상태:** 초안 (2026-12-06). 커밋 전.
+- **2026-12-07 Play 정책·수출 점검 반영:** 0장 계정·데이터 삭제 요청 URL, 1장 Unity Analytics 제거 기록, 3장 출시 전 검증 절차, 7장 7번.
 - **정본:** `docs/MOCHIRONG_GDD_v1.4.md`(이하 GDD), `docs/MOCHIRONG_Monetization_v0.4.md`(이하 수익화 문서, 2026-12-07 4차: 인앱결제 없음·광고 중심, EEA·영국 제외), `project.yaml`. 옛 README 기술 스택 표는 GDD와 다르면 GDD를 따랐다.
 - **이 문서는 사실표이고 법률 자문이 아니다.** 법적 판단이 필요한 항목은 7장 "출시 전 확인"에 따로 모았고, 판단은 적지 않았다.
 - **표기:** `확인됨` = 아래 출처 URL의 공식 페이지에서 읽은 내용. `확인 필요` = 읽은 공식 페이지에 없거나 읽지 못한 것(단정하지 않는다). 조회일은 모두 **2026-12-06**이다. 페이지에 "마지막 수정" 표시가 없으면 `표시 없음`으로 적었다.
@@ -18,6 +19,7 @@
 | Android 패키지 이름 | `com.elysiumworks.mochirong` | Play Console, Firebase 앱 등록, OAuth 클라이언트 |
 | 공개 연락 이메일 | `elysiumworks1013@gmail.com` | 방침의 문의처, 스토어 연락처 |
 | 개인정보처리방침 URL | https://sites.google.com/view/mochirong-privacy/%ED%99%88 (공개 Google Sites, 2026-12-06 게시, 로그인 없이 열림을 사용자가 확인. 게시본은 사용자가 관리) | Play Console 앱 콘텐츠·스토어 등록정보, 앱 안 링크 |
+| 계정·데이터 삭제 요청 URL | https://sites.google.com/view/mochirong-data-removal (개인정보처리방침과 **별도** Google Sites, 2026-12-07 게시, 게시본은 사용자가 관리. 이 문서에서 고치지 않는다) | Play Console Data safety 삭제 질문, 방침의 삭제 안내 |
 | Play 개발자 계정 | **개인 계정**, 개발자 표시 이름 **Elysium Works** (2026-12-06 확정. 계정 생성일 기준은 확인 필요, `PLAY_CONSOLE_CHECKLIST.md` 0·5장) | Play Console |
 | 개인정보 처리 책임자·사업자 정보 | **확인 필요** (방침에 법적으로 적어야 하는 항목은 7장 "출시 전 확인") | 방침 |
 
@@ -37,6 +39,7 @@
 | 자체 서버 | 없음 | 없음 | "검토"만(미확정) | GDD 17.6 |
 
 - 푸시 토큰과 FCM은 **쓰지 않는다**(D3). 서버가 보내는 알림은 없다.
+- **Unity Analytics 모듈 제거 (2026-12-07).** `Packages/manifest.json`에서 `com.unity.modules.unityanalytics`를 뺐다(코드 사용처·의존 패키지 없음, `UnityConnectSettings`의 Analytics는 이미 꺼짐). **분석은 Firebase만 쓴다.**
 
 ---
 
@@ -83,6 +86,19 @@
 | 광고 선언(앱 콘텐츠) | "없음" | "예"(Google 도움말: 광고 SDK를 통한 광고도 포함해 선언) |
 | 광고 ID 수집 | Firebase Analytics는 SDK 기본으로 수집하지만, **MVP에서는 끄기로 결정(D6)**. 끄는 후보 방법은 Firebase 문서의 `google_analytics_adid_collection_enabled=false`. **구현 후 병합 매니페스트로 검증 필요**(꺼졌다고 단정하지 않는다). 끈 뒤 Data safety 답이 어떻게 달라지는지는 읽은 문서에 없음(확인 필요) | AdMob이 수집(선택 사항: "광고 ID 수집은 선택", 사용자가 재설정·삭제 가능). **1.0에서 AdMob을 넣을 때 광고 ID 취급을 다시 정한다 [후속]** |
 | 해야 할 확인 | **빌드 후 병합된 `AndroidManifest.xml`에서 광고 ID 수집 설정과 `AD_ID` 권한이 어떻게 되어 있는지 확인** | 같음 + Data safety의 "기기 또는 기타 ID" 선언 |
+
+**출시 전 검증 절차 (2026-12-07, 상태: 빌드 후 검증)**
+
+| 순서 | 할 일 | 도구 | 기록 |
+|---|---|---|---|
+| 1 | 릴리스 빌드에서 병합된 `AndroidManifest.xml`을 뽑는다 | AAB: `bundletool dump manifest` / APK: APK Analyzer 또는 `aapt2 dump xmltree` | 날짜·빌드 버전 |
+| 2 | `com.google.android.gms.permission.AD_ID` 권한이 있는지 | 위 출력 | 있음/없음 |
+| 3 | `google_analytics_adid_collection_enabled` meta-data가 `false`인지 | 위 출력 | 값 |
+| 4 | 요청 권한 목록이 Data safety·권한 선언 답과 맞는지 | `aapt2 dump permissions` 등 | 일치/차이 |
+| 5 | 결과에 맞춰 Data safety 답을 확정한다 | Play Console | 확정 날짜 |
+
+- 지금은 "꺼졌다"고 쓰지 않는다. 결과는 날짜와 함께 이 표 아래에 적는다.
+- 1.0에서 AdMob을 넣으면 `AD_ID`가 들어오는 것이 정상이다. 그때 광고 ID 취급(D6 [후속])과 Data safety의 "기기 또는 기타 ID" 선언을 다시 정한다.
 
 ---
 
@@ -147,6 +163,11 @@
 4. (참고) iOS 추적 투명성 안내: iOS는 1.3, 그때 확인.
 5. **구글 계정 연동(1.0) 도입 때 바뀌는 것**: 개인정보처리방침 내용, Data safety 답, 계정 삭제 요건(앱 안·웹 삭제 요청 수단이 필요한지). 공식 문서 확인 필요 (`PLAY_CONSOLE_CHECKLIST.md` 7장 6번과 같은 항목).
 6. **광고만 남을 때 Data safety·`AD_ID` 선언 재확인** (수익화 v0.4). 인앱결제가 없어 "구매 내역"·결제 관련 답이 빠진다. AdMob을 넣는 1.0에서 광고 ID 취급(D6 [후속])과 함께 다시 정한다.
+7. **개인정보처리방침에 넣을 계정·데이터 삭제 내용 (2026-12-07):** 앱 안 삭제 경로와 웹 삭제 요청 페이지(GDD 17.6). **웹 삭제 요청 페이지는 게시됨**(0장 참조). 삭제 뒤에도 남는 데이터와 보관 사유:
+   - **Firebase Analytics**: `user_id`를 쓰지 않아(D2) 앱 인스턴스 ID 기준으로만 집계된다.
+   - **Firebase Crashlytics**: 스택 트레이스와 식별자는 90일 뒤 삭제 절차가 시작된다(6장 #2).
+   - **사용자 삭제 요청 시 Firebase 쪽 데이터 처리**: [확인 필요].
+   - 정책은 보안·사기 방지·법적 의무를 위한 보관을 허용하되, 방침 등에 분명히 알리라고 한다 (Play 도움말 answer/13327111).
 
 ---
 
