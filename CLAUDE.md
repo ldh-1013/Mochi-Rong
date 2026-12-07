@@ -7,7 +7,7 @@ Claude Code 서브에이전트 49개로 운영하는 인디 게임 개발 프레
 
 - **게임**: 모찌롱 (Mochi Rong)
 - **장르/형태**: 모바일 2D 픽셀 아트 게임, 솔로 개발
-- **기준 문서**: `docs/MOCHIRONG_GDD_v1.3.md` (수익화 전략은 `docs/MOCHIRONG_Monetization_v0.3.md`. 파일이 없으면 사용자에게 알리고 임의로 만들지 않는다)
+- **기준 문서**: `docs/MOCHIRONG_GDD_v1.4.md` (수익화 전략은 `docs/MOCHIRONG_Monetization_v0.4.md`. 파일이 없으면 사용자에게 알리고 임의로 만들지 않는다)
 - **저장소**: https://github.com/ldh-1013/Mochi-Rong.git (브랜치 `main`)
 
 ## 기술 스택

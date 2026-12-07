@@ -44,6 +44,7 @@ def print_offline():
         for cap in (8, 10, 12):
             d = off_day(lv, cap)
             cells.append(f"{d:.1f} SP ({d / D0:.0%})")
+        # v0.3 비교용 (수익화 v0.4에서 폐기된 값. v0.4 계산은 tools/sim/econ_v04.py / income_v04.py): 패스·멤버십 상한(10h·12h) 열은 v0.4에서 삭제
         d = off_day(lv, 12, ad_double=True)
         cells.append(f"{d:.1f} SP ({d / D0:.0%})")
         rows.append(cells)
@@ -53,6 +54,7 @@ def print_offline():
     print(f"- **현행 식**은 조수가 없어도 시간당 {now:.1f} SP라 하루 3번 복귀면 약 {now * eff_hours(8):.1f} SP = D0의 {now * eff_hours(8) / D0:.0%} 였습니다 (제안 {off_day(0) / D0:.0%}).")
     print("- 조수 Lv 합이 어느 상한에서도 100%를 넘지 않는지: " +
           ", ".join(f"{n} {off_day(60, c) / D0:.1%}" for n, c in CAPS.items()) + " ✅")
+    # v0.3 비교용 (수익화 v0.4에서 폐기된 값. v0.4 계산은 tools/sim/econ_v04.py / income_v04.py): 멤버십 상한 문구 (v0.4에서 멤버십 삭제)
     print(f"- 4번째 조수(슥슥이 1.1) Lv20까지 합 80이면 멤버십 상한에서 {off_day(80, 12) / D0:.0%} → 1.1 때 조정 필요 (19장 리스크 후보)")
 
 
