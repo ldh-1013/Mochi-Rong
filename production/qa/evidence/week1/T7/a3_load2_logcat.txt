@@ -1,0 +1,9 @@
+12-08 01:05:45.240 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:05:45.305 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:06:01.321 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:06:01.362 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:06:02.226 W/Unity   (21746): AndroidJNIHelper.GetSignature: using Byte parameters is obsolete, use SByte parameters instead
+12-08 01:06:02.241 W/Unity   (21746): AndroidJNIHelper: converting from Byte array is obsolete, use SByte array instead
+12-08 01:06:02.278 I/Unity   (21746): [T7Cloud] 받은 크기: 전체 1048809 B, payloadBytes 1048576, payload 길이 1048576
+12-08 01:06:02.279 I/Unity   (21746): [T7Cloud] 받음: 클라우드 rev 3 (f6273b0b), 로컬 rev 3 (f6273b0b)
+12-08 01:06:02.279 I/Unity   (21746): [T7Cloud] 같은 저장이다. 바꿀 것 없음

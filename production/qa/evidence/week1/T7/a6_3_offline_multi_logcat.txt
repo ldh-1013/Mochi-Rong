@@ -1,0 +1,21 @@
+12-08 01:32:41.077 I/Unity   (15608): [T7Cloud] 열기 방식 바꿈: 네트워크만
+12-08 01:32:45.080 I/Unity   (15608): [T7Cloud] 열기 방식 바꿈: 캐시 우선
+12-08 01:32:51.809 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED true
+12-08 01:32:51.985 I/wpa_supplicant(21617): CTRL-EVENT-DISCONNECTED bssid=<masked> reason=3 locally_generated=1
+12-08 01:33:05.033 I/Unity   (15608): [T7Cloud] 로컬 값 +1 (저장 전)
+12-08 01:33:08.642 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 11, payload 1024 B
+12-08 01:33:08.643 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 11, 열기 방식 캐시 우선
+12-08 01:33:09.039 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.4초)
+12-08 01:33:09.241 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1256 B, rev 11 (0.6초)
+12-08 01:33:09.638 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 12, payload 1024 B
+12-08 01:33:09.638 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 12, 열기 방식 캐시 우선
+12-08 01:33:09.833 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.2초)
+12-08 01:33:10.034 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1256 B, rev 12 (0.4초)
+12-08 01:33:11.039 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 13, payload 1024 B
+12-08 01:33:11.040 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 13, 열기 방식 캐시 우선
+12-08 01:33:11.233 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.2초)
+12-08 01:33:11.437 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1256 B, rev 13 (0.4초)
+12-08 01:33:58.133 I/ActivityManager( 1408): Force stopping com.elysiumworks.mochirong appid=10036 user=0: from pid 9734 (com.android.settings)
+12-08 01:33:58.139 I/ActivityManager( 1408): Killing 15608:com.elysiumworks.mochirong/u0a36 (adj 900): stop com.elysiumworks.mochirong due to from pid 9734 (com.android.settings)
+12-08 01:34:03.010 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED false
+12-08 01:34:08.524 I/wpa_supplicant( 2504): CTRL-EVENT-CONNECTED - Connection to <masked> completed [id=0 id_str=<masked>

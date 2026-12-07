@@ -98,6 +98,7 @@
 | 5 | 결과에 맞춰 Data safety 답을 확정한다 | Play Console | 확정 날짜 |
 
 - 지금은 "꺼졌다"고 쓰지 않는다. 결과는 날짜와 함께 이 표 아래에 적는다.
+- **알려진 추가 권한 (2026-12-08, T7):** Play 게임즈 플러그인 v2.2.1을 넣은 시험 APK(sandbox, T7 A1)에 `android.permission.ACCESS_NETWORK_STATE`가 요청 권한으로 들어갔다. 1.0에 플러그인을 넣으면 위 4번 확인 때 이 권한이 목록에 있는지 보고 권한 선언 답과 맞춘다. 이 권한이 Data safety 수집 항목에 해당하는지는 [확인 필요]. 근거 `production/qa/evidence/week1/T7/T7_report.md`. Play 게임즈 SDK가 수집하는 데이터도 Data safety 답에 반영해야 하는지 구글 공식 문서로 확인한다 [확인 필요]
 - 1.0에서 AdMob을 넣으면 `AD_ID`가 들어오는 것이 정상이다. 그때 광고 ID 취급(D6 [후속])과 Data safety의 "기기 또는 기타 ID" 선언을 다시 정한다.
 
 ---

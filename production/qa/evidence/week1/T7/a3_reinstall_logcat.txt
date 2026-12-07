@@ -1,0 +1,31 @@
+12-08 01:08:16.635 I/SignInPerformer-24( 2928): (REDACTED) Handling request [%s], isFirstPartyCaller [%s]
+12-08 01:08:16.637 I/SignInPerformer-24( 2928): Successfully brokered first-party unauthenticated GamesService [CONTEXT service_id=1 ]
+12-08 01:08:20.040 I/SignInPerformer-25( 2928): Requested scopes is empty. Promoting to `games_lite`. [CONTEXT service_id=1 ]
+12-08 01:08:20.040 I/SignInPerformer-25( 2928): (REDACTED) Handling request [%s], isFirstPartyCaller [%s]
+12-08 01:08:20.040 I/SignInPerformer-25( 2928): (REDACTED) java sdk version: [%s]	unity sdk version: [%s]	native sdk version: [%s]
+12-08 01:08:20.093 I/SignInPerformer-25( 2928): (REDACTED) Successfully resolved account: [%s]
+12-08 01:08:20.185 I/SignInPerformer-25( 2928): (REDACTED) Successfully authorized %s
+12-08 01:08:20.190 I/SignInPerformer-25( 2928): (REDACTED) Successfully found player (id [%s], originalId [%s], displayName [%s]) for account [%s]
+12-08 01:08:20.195 I/SignInPerformer-25( 2928): (REDACTED) Successfully found game: displayName [%s], applicationId [%s], packageName [%s]
+12-08 01:08:20.222 I/SignInPerformer-25( 2928): (REDACTED) Started a new game run [%s]
+12-08 01:08:20.237 I/SignInPerformer-25( 2928): Connection from games connect service, returning false for shouldShowWelcomePopup. [CONTEXT service_id=1 ]
+12-08 01:08:20.249 I/SignInPerformer-26( 2928): Requested scopes is empty. Promoting to `games_lite`. [CONTEXT service_id=1 ]
+12-08 01:08:20.249 I/SignInPerformer-26( 2928): (REDACTED) Handling request [%s], isFirstPartyCaller [%s]
+12-08 01:08:20.249 I/SignInPerformer-26( 2928): (REDACTED) java sdk version: [%s]	unity sdk version: [%s]	native sdk version: [%s]
+12-08 01:08:20.251 I/SignInPerformer-26( 2928): (REDACTED) Found existing game run [%s]
+12-08 01:08:20.259 I/SignInPerformer-26( 2928): (REDACTED) Successfully resolved account: [%s]
+12-08 01:08:20.273 I/SignInPerformer-26( 2928): (REDACTED) Successfully authorized %s
+12-08 01:08:20.277 I/SignInPerformer-26( 2928): (REDACTED) Successfully found player (id [%s], originalId [%s], displayName [%s]) for account [%s]
+12-08 01:08:20.279 I/SignInPerformer-26( 2928): (REDACTED) Successfully found game: displayName [%s], applicationId [%s], packageName [%s]
+12-08 01:08:20.296 I/SignInPerformer-26( 2928): (REDACTED) Connection from [%s], returning true for shouldShowWelcomePopup.
+12-08 01:08:22.760 I/Unity   (23432): [T7Cloud] 시작: deviceId d2305260, 로컬 saveRevision 0
+12-08 01:08:23.432 I/Unity   (23432): [T7Cloud] 로그인 결과: Success
+12-08 01:10:31.509 I/InputDispatcher( 1408): Delivering touch to (23432): action: 0x0, ab=0x0, f=0x0, d=0, '3667782', t=1 
+12-08 01:10:31.570 I/InputDispatcher( 1408): Delivering touch to (23432): action: 0x1, ab=0x0, f=0x0, d=0, '3667782', t=1 
+12-08 01:10:31.618 I/SignInPerformer-27( 2928): (REDACTED) Handling request [%s], isFirstPartyCaller [%s]
+12-08 01:10:31.619 I/SignInPerformer-27( 2928): Successfully brokered first-party unauthenticated GamesService [CONTEXT service_id=1 ]
+12-08 01:10:32.543 I/Unity   (23432): [T7Cloud] 받은 크기: 전체 1048809 B, payloadBytes 1048576, payload 길이 1048576
+12-08 01:10:32.544 I/Unity   (23432): [T7Cloud] 받음: 클라우드 rev 3 (f6273b0b), 로컬 rev 0 (d2305260)
+12-08 01:10:40.738 I/InputDispatcher( 1408): Delivering touch to (23432): action: 0x0, ab=0x0, f=0x0, d=0, '3667782', t=1 
+12-08 01:10:40.795 I/InputDispatcher( 1408): Delivering touch to (23432): action: 0x1, ab=0x0, f=0x0, d=0, '3667782', t=1 
+12-08 01:10:40.859 I/Unity   (23432): [T7Cloud] 선택: 오른쪽 rev 3, 고르지 않은 쪽은 save.cloudconflict.bak로 남김

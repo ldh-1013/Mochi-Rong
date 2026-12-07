@@ -1,0 +1,22 @@
+12-08 01:03:00.449 I/Unity   (21746): [T7Cloud] 시작: deviceId f6273b0b, 로컬 saveRevision 1
+12-08 01:03:01.215 I/Unity   (21746): [T7Cloud] 로그인 결과: Success
+12-08 01:03:31.376 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:31.506 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:35.048 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:35.106 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:38.556 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:38.614 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:38.654 I/Unity   (21746): [T7Cloud] 로컬 저장: saveRevision 2, payload 102400 B
+12-08 01:03:39.384 W/Unity   (21746): AndroidJNIHelper.GetSignature: using Byte parameters is obsolete, use SByte parameters instead
+12-08 01:03:39.387 W/Unity   (21746): AndroidJNIHelper: converting Byte array is obsolete, use SByte array instead
+12-08 01:03:39.475 I/Unity   (21746): [T7Cloud] 올리기 결과: Success, 102632 B
+12-08 01:03:44.754 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:44.813 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:47.163 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:47.237 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:47.922 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x0, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:47.957 I/InputDispatcher( 1408): Delivering touch to (21746): action: 0x1, ab=0x0, f=0x0, d=0, '28d6068', t=1 
+12-08 01:03:48.005 I/Unity   (21746): [T7Cloud] 로컬 저장: saveRevision 3, payload 1048576 B
+12-08 01:03:48.699 W/Unity   (21746): AndroidJNIHelper.GetSignature: using Byte parameters is obsolete, use SByte parameters instead
+12-08 01:03:48.700 W/Unity   (21746): AndroidJNIHelper: converting Byte array is obsolete, use SByte array instead
+12-08 01:03:48.875 I/Unity   (21746): [T7Cloud] 올리기 결과: Success, 1048809 B

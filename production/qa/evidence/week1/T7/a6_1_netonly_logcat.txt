@@ -1,0 +1,20 @@
+12-08 01:22:09.515 I/Unity   (15608): [T7Cloud] 시작: deviceId d2305260, 로컬 saveRevision 7
+12-08 01:22:10.160 I/Unity   (15608): [T7Cloud] 로그인 결과: Success
+12-08 01:23:19.410 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED true
+12-08 01:23:19.691 I/wpa_supplicant( 3849): CTRL-EVENT-DISCONNECTED bssid=<masked> reason=3 locally_generated=1
+12-08 01:23:29.328 I/Unity   (15608): [T7Cloud] 로컬 값 +1 (저장 전)
+12-08 01:23:33.041 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 8, payload 1024 B
+12-08 01:23:33.047 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 8, 열기 방식 네트워크만
+12-08 01:23:33.222 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.2초)
+12-08 01:23:33.287 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1255 B, rev 8 (0.2초)
+12-08 01:23:33.304 W/SnapshotUploaderGrpcBase( 2928): wgc{code=UNAVAILABLE, description=wgc{code=UNAVAILABLE, description=null, cause=m1.ex: Exception in BidirectionalStream: net::ERR_INTERNET_DISCONNECTED, ErrorCode=2, InternalErrorCode=-106, Retryable=false
+12-08 01:23:33.304 W/SnapshotUploaderGrpcBase( 2928): 	at org.chromium.net.impl.CronetBidirectionalStream.onError(:com.google.android.gms.dynamite_cronetdynamite@264531035@26.45.31 (260400-0):26)
+12-08 01:23:33.304 W/SnapshotUploaderGrpcBase( 2928): }}
+12-08 01:23:55.473 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED false
+12-08 01:24:00.080 I/wpa_supplicant(17465): CTRL-EVENT-CONNECTED - Connection to <masked> completed [id=0 id_str=<masked>
+12-08 01:27:22.098 I/Unity   (15608): [T7Cloud] 불러오기 시작: 열기 방식 네트워크만
+12-08 01:27:23.183 I/Unity   (15608): [T7Cloud] 열기 결과: Success (1.1초)
+12-08 01:27:23.215 I/Unity   (15608): [T7Cloud] 받은 크기: 전체 1255 B, payloadBytes 1024, payload 길이 1024
+12-08 01:27:23.216 I/Unity   (15608): [T7Cloud] 받음: 클라우드 rev 8 (d2305260, 저장 12-08 01:23:33), 로컬 rev 8 (d2305260, 저장 12-08 01:23:33)
+12-08 01:27:23.216 I/Unity   (15608): [T7Cloud] 더 새것 판정: saveRevision 기준 같음 (참고: 저장 시각 기준이었다면 같음)
+12-08 01:27:23.216 I/Unity   (15608): [T7Cloud] 같은 저장이다. 바꿀 것 없음

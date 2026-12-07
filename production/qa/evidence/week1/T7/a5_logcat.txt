@@ -1,0 +1,106 @@
+12-08 01:14:07.612 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for b9aa09c6
+12-08 01:14:07.615 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for b9aa09c6: 2
+12-08 01:14:07.631 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.631 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.636 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for 3a544b6a
+12-08 01:14:07.638 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for 3a544b6a: 1
+12-08 01:14:07.652 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.653 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.681 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for 2cd4f27
+12-08 01:14:07.683 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for 2cd4f27: 1
+12-08 01:14:07.701 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.702 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.726 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for d71dce74
+12-08 01:14:07.729 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for d71dce74: 2
+12-08 01:14:07.772 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for 92ddb9ca
+12-08 01:14:07.772 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.772 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.773 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for 92ddb9ca: 1
+12-08 01:14:07.791 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-08 01:14:07.792 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.903 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.903 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.919 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.919 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.963 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.963 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.974 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:24.976 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.015 I/PlayGamesServices[GamesSyncAdapter]( 2928): Starting sync for 92ddb9ca
+12-09 01:15:25.046 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.046 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.080 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.080 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.088 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:25.088 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:26.277 I/PlayGamesServices[GamesSyncAdapter]( 2928): Sync duration for 92ddb9ca: 1262
+12-09 01:15:26.284 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:26.284 W/PlayGamesServices[DataBroker]( 2928): No player ID found when refreshing
+12-09 01:15:27.499 I/Unity   ( 5232): [T7Cloud] 시작: deviceId d2305260, 로컬 saveRevision 3
+12-09 01:15:27.499 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-09 01:15:27.499 I/Unity   ( 5232): T7CloudTest:Start()
+12-09 01:15:28.183 I/Unity   ( 5232): [T7Cloud] 로그인 결과: Success
+12-09 01:15:28.183 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-09 01:15:28.183 I/Unity   ( 5232): T7CloudTest:OnAuth(SignInStatus)
+12-09 01:15:28.183 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-09 01:15:49.588 I/Unity   ( 5232): [T7Cloud] 로컬 저장: saveRevision 4, payload 1024 B
+12-09 01:15:49.588 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-09 01:15:49.588 I/Unity   ( 5232): T7CloudTest:SaveAll()
+12-09 01:15:49.588 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-09 01:15:50.256 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-09 01:15:50.256 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-09 01:15:50.258 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-09 01:15:50.258 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-09 01:15:50.319 I/Unity   ( 5232): [T7Cloud] 올리기 결과: Success, 1254 B
+12-09 01:15:50.319 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-09 01:15:50.319 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:16:20.157 I/Unity   ( 5232): [T7Cloud] 로컬 값 +1 (저장 전)
+12-08 01:16:20.157 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:16:20.157 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-08 01:16:23.235 I/Unity   ( 5232): [T7Cloud] 로컬만 저장 (클라우드 안 올림): saveRevision 5, 저장 시각 12-08 01:16:23
+12-08 01:16:23.235 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:16:23.235 I/Unity   ( 5232): T7CloudTest:SaveLocalOnly()
+12-08 01:16:23.235 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-08 01:16:39.385 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:ReadBinaryData(ISavedGameMetadata, Action`2)
+12-08 01:16:39.385 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:16:39.388 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:ReadBinaryData(ISavedGameMetadata, Action`2)
+12-08 01:16:39.388 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:16:39.414 I/Unity   ( 5232): [T7Cloud] 받은 크기: 전체 1254 B, payloadBytes 1024, payload 길이 1024
+12-08 01:16:39.414 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:16:39.414 I/Unity   ( 5232): T7CloudTest:<Download>b__33_1(SavedGameRequestStatus, Byte[])
+12-08 01:16:39.414 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:16:39.414 I/Unity   ( 5232): [T7Cloud] 받음: 클라우드 rev 4 (d2305260, 저장 12-09 01:15:49), 로컬 rev 5 (d2305260, 저장 12-08 01:16:23)
+12-08 01:16:39.414 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:16:39.414 I/Unity   ( 5232): T7CloudTest:<Download>b__33_1(SavedGameRequestStatus, Byte[])
+12-08 01:16:39.414 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:16:39.415 I/Unity   ( 5232): [T7Cloud] 더 새것 판정: saveRevision 기준 로컬 (참고: 저장 시각 기준이었다면 클라우드)
+12-08 01:16:39.415 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:16:39.415 I/Unity   ( 5232): T7CloudTest:<Download>b__33_1(SavedGameRequestStatus, Byte[])
+12-08 01:16:39.415 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:04.882 I/Unity   ( 5232): [T7Cloud] 선택: 왼쪽 rev 5, 고르지 않은 쪽은 save.cloudconflict.bak로 남김
+12-08 01:17:04.882 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:17:04.882 I/Unity   ( 5232): T7CloudTest:Choose(Boolean)
+12-08 01:17:04.882 I/Unity   ( 5232): T7CloudTest:DrawChoice(Single, Single)
+12-08 01:17:04.882 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-08 01:17:10.245 I/Unity   ( 5232): [T7Cloud] 로컬 저장: saveRevision 6, payload 1024 B
+12-08 01:17:10.245 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:17:10.245 I/Unity   ( 5232): T7CloudTest:SaveAll()
+12-08 01:17:10.245 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-08 01:17:10.973 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 01:17:10.973 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:10.974 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 01:17:10.974 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:11.076 I/Unity   ( 5232): [T7Cloud] 올리기 결과: Success, 1255 B
+12-08 01:17:11.076 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:17:11.076 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:28.972 I/Unity   ( 5232): [T7Cloud] 로컬 저장: saveRevision 7, payload 1024 B
+12-08 01:17:28.972 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:17:28.972 I/Unity   ( 5232): T7CloudTest:SaveAll()
+12-08 01:17:28.972 I/Unity   ( 5232): T7CloudTest:OnGUI()
+12-08 01:17:29.502 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 01:17:29.502 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:29.503 W/Unity   ( 5232): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 01:17:29.503 W/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()
+12-08 01:17:29.568 I/Unity   ( 5232): [T7Cloud] 올리기 결과: Success, 1255 B
+12-08 01:17:29.568 I/Unity   ( 5232): T7CloudTest:Log(String)
+12-08 01:17:29.568 I/Unity   ( 5232): GooglePlayGames.OurUtils.PlayGamesHelperObject:Update()

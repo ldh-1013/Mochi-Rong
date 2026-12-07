@@ -1,0 +1,13 @@
+12-08 01:41:56.202 I/Unity   ( 8104): [T7Cloud] 시작: deviceId 149a3062, 로컬 saveRevision 13
+12-08 01:41:56.799 I/Unity   ( 8104): [T7Cloud] 로그인 결과: Success
+12-08 01:43:07.665 I/Unity   ( 8543): [T7Cloud] 시작: deviceId 149a3062, 로컬 saveRevision 13
+12-08 01:43:08.238 I/Unity   ( 8543): [T7Cloud] 로그인 결과: Success
+12-08 01:43:12.599 I/Unity   ( 8543): [T7Cloud] 목록(수동): Success, 1개 t7_main(rev 13 / d2305260) (0.7초)
+12-08 01:43:19.796 I/Unity   ( 8543): [T7Cloud] 삭제 시작: 목록에서 t7_main 찾기
+12-08 01:43:20.267 I/Unity   ( 8543): [T7Cloud] 삭제 요청 보냄 (t7_main, rev 13 / d2305260). 결과 콜백 없음 → 3초 뒤 목록으로 확인
+12-08 01:43:23.883 I/Unity   ( 8543): [T7Cloud] 목록(삭제 3초 뒤): Success, 0개 (없음) (0.6초)
+12-08 01:43:27.741 I/Unity   ( 8543): [T7Cloud] 목록(수동): Success, 0개 (없음) (0.5초)
+12-08 01:43:51.527 I/Unity   ( 8543): [T7Cloud] 불러오기 시작: 열기 방식 네트워크만
+12-08 01:43:52.182 I/Unity   ( 8543): [T7Cloud] 열기 결과: Success (0.7초)
+12-08 01:43:52.319 I/Unity   ( 8543): [T7Cloud] 클라우드에 저장 없음 (빈 파일)
+12-08 01:43:58.322 I/Unity   ( 8543): [T7Cloud] 목록(수동): Success, 0개 (없음) (0.7초)

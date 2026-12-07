@@ -1,0 +1,21 @@
+12-08 01:28:47.434 I/Unity   (15608): [T7Cloud] 열기 방식 바꿈: 캐시 우선
+12-08 01:29:04.497 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED true
+12-08 01:29:04.711 I/wpa_supplicant(17465): CTRL-EVENT-DISCONNECTED bssid=<masked> reason=3 locally_generated=1
+12-08 01:29:09.452 I/Unity   (15608): [T7Cloud] 로컬 값 +1 (저장 전)
+12-08 01:29:12.353 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 9, payload 1024 B
+12-08 01:29:12.354 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 9, 열기 방식 캐시 우선
+12-08 01:29:12.613 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.3초)
+12-08 01:29:12.753 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1255 B, rev 9 (0.4초)
+12-08 01:29:33.671 D/AutoWifiController( 1408): ACTION_AIRPLANE_MODE_CHANGED false
+12-08 01:29:38.147 I/wpa_supplicant(21617): CTRL-EVENT-CONNECTED - Connection to <masked> completed [id=0 id_str=<masked>
+12-08 01:29:54.279 I/Unity   (15608): [T7Cloud] 불러오기 시작: 열기 방식 캐시 우선
+12-08 01:29:55.312 I/Unity   (15608): [T7Cloud] 열기 결과: Success (1.0초)
+12-08 01:29:55.421 I/Unity   (15608): [T7Cloud] 받은 크기: 전체 1255 B, payloadBytes 1024, payload 길이 1024
+12-08 01:29:55.422 I/Unity   (15608): [T7Cloud] 받음: 클라우드 rev 9 (d2305260, 저장 12-08 01:29:12), 로컬 rev 9 (d2305260, 저장 12-08 01:29:12)
+12-08 01:29:55.423 I/Unity   (15608): [T7Cloud] 더 새것 판정: saveRevision 기준 같음 (참고: 저장 시각 기준이었다면 같음)
+12-08 01:29:55.424 I/Unity   (15608): [T7Cloud] 같은 저장이다. 바꿀 것 없음
+12-08 01:30:01.687 I/Unity   (15608): [T7Cloud] 로컬 값 +1 (저장 전)
+12-08 01:30:03.918 I/Unity   (15608): [T7Cloud] 로컬 저장: saveRevision 10, payload 1024 B
+12-08 01:30:03.920 I/Unity   (15608): [T7Cloud] 올리기 시작: rev 10, 열기 방식 캐시 우선
+12-08 01:30:04.667 I/Unity   (15608): [T7Cloud] 열기 결과: Success (0.7초)
+12-08 01:30:04.794 I/Unity   (15608): [T7Cloud] 올리기 결과: Success, 1256 B, rev 10 (0.9초)

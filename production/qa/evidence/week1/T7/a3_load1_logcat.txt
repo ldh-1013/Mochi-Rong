@@ -1,0 +1,4 @@
+12-08 00:59:09.647 W/Unity   (17249): AndroidJNIHelper.GetSignature: using Byte parameters is obsolete, use SByte parameters instead
+12-08 00:59:09.650 W/Unity   (17249): AndroidJNIHelper: converting from Byte array is obsolete, use SByte array instead
+12-08 00:59:09.706 I/Unity   (17249): [T7Cloud] 받음: 클라우드 rev 1 (f6273b0b), 로컬 rev 1 (f6273b0b)
+12-08 00:59:09.707 I/Unity   (17249): [T7Cloud] 같은 저장이다. 바꿀 것 없음

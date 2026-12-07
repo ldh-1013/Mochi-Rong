@@ -1,0 +1,19 @@
+12-08 01:36:32.611 I/Unity   ( 5172): [T7Cloud] 시작: deviceId d2305260, 로컬 saveRevision 13
+12-08 01:36:33.511 I/Unity   ( 5172): [T7Cloud] 로그인 결과: Success
+12-08 01:36:46.844 I/Unity   ( 5172): [T7Cloud] 불러오기 시작: 열기 방식 네트워크만
+12-08 01:36:47.505 I/Unity   ( 5172): [T7Cloud] 열기 결과: Success (0.7초)
+12-08 01:36:47.539 I/Unity   ( 5172): [T7Cloud] 받은 크기: 전체 1256 B, payloadBytes 1024, payload 길이 1024
+12-08 01:36:47.540 I/Unity   ( 5172): [T7Cloud] 받음: 클라우드 rev 13 (d2305260, 저장 12-08 01:33:11), 로컬 rev 13 (d2305260, 저장 12-08 01:33:11)
+12-08 01:36:47.541 I/Unity   ( 5172): [T7Cloud] 더 새것 판정: saveRevision 기준 같음 (참고: 저장 시각 기준이었다면 같음)
+12-08 01:36:47.542 I/Unity   ( 5172): [T7Cloud] 같은 저장이다. 바꿀 것 없음
+12-08 01:37:07.442 I/ActivityManager( 1408): Force stopping com.elysiumworks.mochirong appid=10036 user=-1: deletePackageX
+12-08 01:37:07.680 I/ActivityManager( 1408): Force stopping com.elysiumworks.mochirong appid=10036 user=0: pkg removed
+12-08 01:37:07.769 I/ActivityManager( 1408): Force stopping com.elysiumworks.mochirong appid=10036 user=0: pkg removed
+12-08 01:37:35.529 I/Unity   ( 6819): [T7Cloud] 시작: deviceId 149a3062, 로컬 saveRevision 0
+12-08 01:37:36.225 I/Unity   ( 6819): [T7Cloud] 로그인 결과: Success
+12-08 01:38:06.209 I/Unity   ( 6819): [T7Cloud] 불러오기 시작: 열기 방식 네트워크만
+12-08 01:38:06.983 I/Unity   ( 6819): [T7Cloud] 열기 결과: Success (0.8초)
+12-08 01:38:07.115 I/Unity   ( 6819): [T7Cloud] 받은 크기: 전체 1256 B, payloadBytes 1024, payload 길이 1024
+12-08 01:38:07.116 I/Unity   ( 6819): [T7Cloud] 받음: 클라우드 rev 13 (d2305260, 저장 12-08 01:33:11), 로컬 rev 0 (149a3062, 저장 01-01 09:00:00)
+12-08 01:38:07.117 I/Unity   ( 6819): [T7Cloud] 더 새것 판정: saveRevision 기준 클라우드 (참고: 저장 시각 기준이었다면 클라우드)
+12-08 01:38:19.113 I/Unity   ( 6819): [T7Cloud] 선택: 오른쪽 rev 13, 고르지 않은 쪽은 save.cloudconflict.bak로 남김

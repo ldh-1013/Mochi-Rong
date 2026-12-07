@@ -1,0 +1,6 @@
+12-08 00:56:13.738 I/Unity   (17249): [T7Cloud] 로컬 저장: saveRevision 1, payload 1024 B
+12-08 00:56:14.798 W/Unity   (17249): AndroidJNIHelper.GetSignature: using Byte parameters is obsolete, use SByte parameters instead
+12-08 00:56:14.798 W/Unity   (17249): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 00:56:14.807 W/Unity   (17249): AndroidJNIHelper: converting Byte array is obsolete, use SByte array instead
+12-08 00:56:14.807 W/Unity   (17249): GooglePlayGames.Android.AndroidSavedGameClient:CommitUpdate(ISavedGameMetadata, SavedGameMetadataUpdate, Byte[], Action`2)
+12-08 00:56:14.927 I/Unity   (17249): [T7Cloud] 올리기 결과: Success, 1254 B
