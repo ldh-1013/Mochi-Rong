@@ -99,3 +99,6 @@ ehthumbs.db
 
 # Unity Android 네이티브 빌드(Gradle/CMake) 임시 폴더
 /.utmp/
+
+# 기술 검증용 별도 Unity 프로젝트 (T7 등, 본 프로젝트와 분리, 커밋하지 않음)
+/_sandbox/
